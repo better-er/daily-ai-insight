@@ -9,6 +9,7 @@
 
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from enum import Enum
 from typing import Optional
@@ -122,15 +123,25 @@ class DataProcessor:
             for i in range(0, len(news_items), self._batch_size)
         ]
         
-        logger.info(f"Step 2 开始AI结构化抽取，共 {len(batches)} 批，每批 {self._batch_size} 条")
-        
-        for batch_idx, batch in enumerate(batches):
-            logger.info(f"  处理第 {batch_idx + 1}/{len(batches)} 批...")
-            enhanced = self._ai_enhance_batch(batch)
-            # 合并结果
-            for i, enhanced_item in enumerate(enhanced):
-                if enhanced_item:
-                    news_items[news_items.index(batch[i])] = enhanced_item
+        max_workers = min(len(batches), 32)
+        logger.info(f"Step 2 开始AI结构化抽取，共 {len(batches)} 批，每批 {self._batch_size} 条（并发 {max_workers} 路）")
+
+        # 用 ThreadPoolExecutor 并发处理各批，共用 Client 由各线程独立创建
+        with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            future_map = {
+                executor.submit(self._ai_enhance_batch, batch): (batch_idx, batch)
+                for batch_idx, batch in enumerate(batches)
+            }
+            for future in as_completed(future_map):
+                batch_idx, batch = future_map[future]
+                try:
+                    enhanced = future.result()
+                    for i, enhanced_item in enumerate(enhanced):
+                        if enhanced_item:
+                            news_items[news_items.index(batch[i])] = enhanced_item
+                    logger.info(f"  ✓ 第 {batch_idx + 1}/{len(batches)} 批完成")
+                except Exception as e:
+                    logger.error(f"  ✗ 第 {batch_idx + 1}/{len(batches)} 批失败: {e}")
         
         logger.success(f"Step 2 结构化抽取完成，共 {len(news_items)} 条")
         return news_items
