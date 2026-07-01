@@ -64,7 +64,7 @@ class ReportGenerator:
         for key, path in chart_paths.items():
             if path:
                 rel_path = Path(path).name
-                lines.append(f"![{key}](output/{rel_path})")
+                lines.append(f"![{key}]({rel_path})")
                 lines.append("")
         lines.append("")
         lines.append("---")

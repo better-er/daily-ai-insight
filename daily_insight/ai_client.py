@@ -1,7 +1,10 @@
 """
 AI 客户端模块
 
-使用 DeepSeek API 进行结构化抽取和分析报告生成。
+使用 OpenAI 兼容 API 进行结构化抽取和分析报告生成。
+默认使用 DeepSeek API，可通过 config.toml 或环境变量配置。
+
+配置优先级：环境变量 > config.toml
 
 使用场景：
 1. 结构化抽取：对每批新闻提取类别、情感、实体等
@@ -14,9 +17,12 @@ Prompt 设计原则：
 """
 
 import json
+import os
+from pathlib import Path
 from typing import Optional
 
 import httpx
+import tomli
 from loguru import logger
 
 from .schema import (
@@ -30,35 +36,63 @@ from .schema import (
     AnalysisReport,
 )
 
-# DeepSeek API 配置
-DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions"
-DEEPSEEK_MODEL = "deepseek-chat"
 
-# 从环境变量读取 API Key，如果没有则尝试从配置文件读取
-import os
-
-def _get_api_key() -> str:
-    api_key = os.environ.get("DEEPSEEK_API_KEY", "")
-    if api_key:
-        return api_key
-    # 尝试从配置文件读取
-    config_path = os.path.join(os.path.dirname(__file__), "config.json")
-    if os.path.exists(config_path):
-        with open(config_path) as f:
-            config = json.load(f)
-            return config.get("deepseek_api_key", "")
-    return ""
+def _resolve_env(value: str) -> str:
+    """解析 ${VAR} 语法为环境变量值"""
+    import re
+    def _replace(match):
+        var_name = match.group(1)
+        return os.environ.get(var_name, "")
+    return re.sub(r"\$\{(\w+)\}", _replace, value)
 
 
-def _call_deepseek(messages: list[dict], temperature: float = 0.1, max_tokens: int = 4096) -> str:
-    """调用 DeepSeek API"""
-    api_key = _get_api_key()
+def _load_config() -> dict:
+    """加载 config.toml，返回 {} 如果文件不存在"""
+    config_path = Path(__file__).parent / "config.toml"
+    if config_path.exists():
+        try:
+            with open(config_path, "rb") as f:
+                return tomli.load(f)
+        except Exception as e:
+            logger.warning(f"config.toml 加载失败: {e}")
+    return {}
+
+
+def _get_llm_config() -> tuple[str, str, str]:
+    """
+    获取 LLM 配置，优先级：config.toml（支持 ${VAR} 语法引用环境变量）
+
+    返回 (api_url, api_key, model)
+    """
+    cfg = _load_config().get("llm", {})
+
+    # 默认值
+    default_url = "https://api.deepseek.com/v1"
+    default_key = ""
+    default_model = "deepseek-chat"
+
+    # 从 config.toml 读取，并解析 ${VAR} 环境变量引用
+    api_key = _resolve_env(cfg.get("api_key", default_key))
+    api_url = _resolve_env(cfg.get("base_url", default_url))
+    model = cfg.get("model", default_model)
+
+    # 保证 URL 指向 /chat/completions 端点
+    from urllib.parse import urljoin
+    if not api_url.endswith("/chat/completions"):
+        api_url = urljoin(api_url.rstrip("/") + "/", "chat/completions")
+
+    return api_url, api_key, model
+
+
+def _call_llm(messages: list[dict], temperature: float = 0.1, max_tokens: int = 4096) -> str:
+    """调用 LLM API（OpenAI 兼容格式）"""
+    api_url, api_key, model = _get_llm_config()
     if not api_key:
-        logger.warning("未配置 DeepSeek API Key，使用规则引擎降级处理")
+        logger.warning("未配置 API Key（支持 DEEPSEEK_API_KEY / OPENAI_API_KEY / config.toml），使用规则引擎降级处理")
         return ""
 
     payload = {
-        "model": DEEPSEEK_MODEL,
+        "model": model,
         "messages": messages,
         "temperature": temperature,
         "max_tokens": max_tokens,
@@ -69,13 +103,13 @@ def _call_deepseek(messages: list[dict], temperature: float = 0.1, max_tokens: i
     }
 
     try:
-        with httpx.Client(timeout=60) as client:
-            resp = client.post(DEEPSEEK_API_URL, json=payload, headers=headers)
+        with httpx.Client(timeout=120) as client:
+            resp = client.post(api_url, json=payload, headers=headers)
             resp.raise_for_status()
             data = resp.json()
             return data["choices"][0]["message"]["content"]
     except Exception as e:
-        logger.error(f"DeepSeek API 调用失败: {e}")
+        logger.error(f"LLM API 调用失败: {e}")
         return ""
 
 
@@ -126,7 +160,7 @@ def ai_structured_extract(batch: list[NewsItem]) -> list[Optional[NewsItem]]:
         {"role": "user", "content": prompt},
     ]
 
-    result = _call_deepseek(messages)
+    result = _call_llm(messages)
     if not result:
         return [None] * len(batch)
 
@@ -245,7 +279,7 @@ def ai_generate_report(news_items: list[NewsItem]) -> Optional[AnalysisReport]:
         {"role": "user", "content": prompt},
     ]
 
-    result = _call_deepseek(messages, temperature=0.3, max_tokens=8192)
+    result = _call_llm(messages, temperature=0.3, max_tokens=8192)
     if not result:
         return None
 

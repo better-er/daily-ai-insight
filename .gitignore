@@ -9,9 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Config with secrets
-daily_insight/config.json
-
 # Temporary test files
 _test_*.py
 _debug_*.py

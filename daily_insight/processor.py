@@ -10,6 +10,7 @@
 import json
 import re
 from datetime import datetime, timezone
+from enum import Enum
 from typing import Optional
 
 from loguru import logger
@@ -33,43 +34,31 @@ def truncate(text: str, max_len: int = 1500) -> str:
     return text[:max_len] if len(text) > max_len else text
 
 
-def _parse_rfc2822(dt_str: str) -> datetime | None:
-    """尝试解析 RFC 2822 格式 (如 'Tue, 30 Jun 2026 17:00:00 +0000')"""
-    import email.utils
-    try:
-        parsed = email.utils.parsedate_to_datetime(dt_str)
-        if parsed:
-            return parsed
-    except Exception as e:
-        logger.debug(f"RFC 2822 解析失败 \"{dt_str}\": {e}")
-    return None
-
-
 def parse_datetime(dt_str: str) -> datetime:
-    """解析各种格式的时间字符串"""
+    """解析各种格式的时间字符串，失败则抛出 ValueError"""
     if not dt_str:
-        return datetime.now(timezone.utc)
+        raise ValueError("时间字符串为空")
+    # ISO格式
     try:
-        # ISO格式
         return datetime.fromisoformat(dt_str.replace("Z", "+00:00"))
-    except (ValueError, TypeError) as e:
-        logger.debug(f"ISO格式解析失败 \"{dt_str}\": {e}")
+    except (ValueError, TypeError):
+        pass
+    # arXiv 格式: 2026-06-30T18:00:00Z
     try:
-        # arXiv 格式: 2026-06-30T18:00:00Z
         return datetime.strptime(dt_str, "%Y-%m-%dT%H:%M:%S%z")
-    except (ValueError, TypeError) as e:
-        logger.debug(f"arXiv格式解析失败 \"{dt_str}\": {e}")
+    except (ValueError, TypeError):
+        pass
+    # 无时区 ISO
     try:
-        # 无时区 ISO
         return datetime.strptime(dt_str[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-    except (ValueError, TypeError) as e:
-        logger.debug(f"无时区格式解析失败 \"{dt_str}\": {e}")
+    except (ValueError, TypeError):
+        pass
     # RFC 2822 (RSS常用格式: "Tue, 30 Jun 2026 17:00:00 +0000")
-    rfc_result = _parse_rfc2822(dt_str)
-    if rfc_result is not None:
-        return rfc_result
-    logger.warning(f"无法解析时间字符串 \"{dt_str}\"，使用当前时间")
-    return datetime.now(timezone.utc)
+    import email.utils
+    parsed = email.utils.parsedate_to_datetime(dt_str)
+    if parsed is not None:
+        return parsed
+    raise ValueError(f"无法解析时间字符串 \"{dt_str}\"")
 
 
 class DataProcessor:
@@ -85,6 +74,11 @@ class DataProcessor:
         """
         cleaned = []
         for i, item in enumerate(raw_items):
+            try:
+                published_at = parse_datetime(item.get("published_at", ""))
+            except (ValueError, TypeError) as e:
+                logger.warning(f"跳过新闻 {i}: 时间解析失败 - {e}")
+                continue
             cleaned_item = {
                 "id": f"news_{i:04d}",
                 "title": clean_html(item.get("title", "")).strip(),
@@ -92,7 +86,7 @@ class DataProcessor:
                 "source": item.get("source", "Unknown"),
                 "source_type": item.get("source_type", "unknown"),
                 "url": item.get("url", ""),
-                "published_at": parse_datetime(item.get("published_at", "")).isoformat(),
+                "published_at": published_at.isoformat(),
                 "collected_at": datetime.now(timezone.utc).isoformat(),
             }
             if cleaned_item["title"]:
@@ -115,8 +109,12 @@ class DataProcessor:
         
         # 先做基于规则的基础分类（作为AI抽取的前置过滤）
         for item in cleaned_items:
-            base = self._rule_based_classify(item)
-            news_items.append(base)
+            try:
+                base = self._rule_based_classify(item)
+                news_items.append(base)
+            except (ValueError, TypeError) as e:
+                logger.warning(f"跳过新闻 {item.get('id', '?')}: 规则分类失败 - {e}")
+                continue
         
         # 分批使用AI进行结构化增强
         batches = [
@@ -188,18 +186,58 @@ class DataProcessor:
         from .ai_client import ai_structured_extract
         return ai_structured_extract(batch)
 
+    def _serialize_item(self, item: NewsItem) -> dict:
+        """将 NewsItem 序列化为 JSON 兼容的 dict（枚举→value, datetime→isoformat）"""
+        d = {}
+        for field, value in item.__dict__.items():
+            if isinstance(value, Enum):
+                d[field] = value.value
+            elif isinstance(value, datetime):
+                d[field] = value.isoformat()
+            elif isinstance(value, list):
+                d[field] = list(value)
+            else:
+                d[field] = value
+        return d
+
     def save_structured(self, news_items: list[NewsItem], filename: str = "structured_news.json"):
-        """保存结构化数据"""
+        """保存结构化数据（枚举转value, datetime转isoformat）"""
         path = __import__("pathlib").Path(__file__).parent / "data" / filename
         with open(path, "w", encoding="utf-8") as f:
-            data = [item.__dict__ for item in news_items]
-            # 处理枚举和datetime序列化
-            json.dump(data, f, ensure_ascii=False, indent=2, default=str)
+            data = [self._serialize_item(item) for item in news_items]
+            json.dump(data, f, ensure_ascii=False, indent=2)
         logger.info(f"结构化数据已保存到 {path}")
 
     def load_structured(self, filename: str = "structured_news.json") -> list[NewsItem]:
         """加载结构化数据"""
+        from datetime import datetime
+        from dacite import from_dict, Config
+        from .schema import NewsItem
+
         path = __import__("pathlib").Path(__file__).parent / "data" / filename
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
-        return [NewsItem(**item) for item in data]
+
+        def _parse_dt(val: str) -> datetime:
+            return datetime.fromisoformat(val.replace("Z", "+00:00"))
+
+        items = []
+        for item_data in data:
+            try:
+                item = from_dict(
+                    data_class=NewsItem, data=item_data,
+                    config=Config(
+                        strict=True,
+                        type_hooks={
+                            datetime: _parse_dt,
+                            Category: Category,
+                            Sentiment: Sentiment,
+                        },
+                        cast=[Category, Sentiment],
+                    ),
+                )
+                items.append(item)
+            except Exception as e:
+                logger.error(f"反序列化新闻项失败: {e}")
+                continue
+        return items

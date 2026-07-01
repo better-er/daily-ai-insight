@@ -1,0 +1,7 @@
+# LLM 配置（OpenAI 兼容格式）
+# 本文件为最终配置，优先级最高。
+# api_key 默认使用环境变量 ${DEEPSEEK_API_KEY}，也可显式填写。
+[llm]
+base_url = "https://api.deepseek.com/v1"
+api_key = "${DEEPSEEK_API_KEY}"
+model = "deepseek-chat"

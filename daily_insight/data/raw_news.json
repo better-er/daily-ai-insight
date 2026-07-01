@@ -1,12 +1,82 @@
 [
   {
+    "title": "Comparing open weight AI models and providers",
+    "url": "https://wagtail.org/blog/comparing-open-weight-ai-models-and-providers/",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:40:35+00:00",
+    "points": 1,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "Show HN: A metadata-driven UI for comparing AI image and video models",
+    "url": "https://www.vioevo.com",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:36:40+00:00",
+    "points": 1,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "BaseRT, A fast inference runtime for local AI on Apple Silicon",
+    "url": "https://www.basecompute.co/getbasert",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:30:44+00:00",
+    "points": 2,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "Show HN: A collection of firsthand WW2 stories passed down through families",
+    "url": "https://grandpaswar.com/",
+    "summary": "I scrape the internet for family stories about WW2. It&#x27;s fascinating, and I curate a collection on this site. I don&#x27;t make any money for it whatsoever and don&#x27;t plan to, its a digital museum to satisfy my autistic passion for WW2. Hopefully you find this as interesting as I do.<p>Some things I&#x27;ve learned from this project I&#x27;ve never learned in countless books:<p>- It was extremely common for kids to lie about their age to enlist, much more than talked about.<p>- Taking prisoners was much less common than talked about, even with the Allies.<p>- The Japanese had a viral habit in which they threw babies in the air to stab them. It comes up in stories all over the Pacific.<p>- Patton was hilarious<p>The overall impression is like the film Come and See. These stories show how dark war is. If everyone read all of these stories nobody would have an appetite for war anymore. Even the countless veteran memoirs I&#x27;ve read don&#x27;t convey this as well as all of these anecdotes do, that war is hell.",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:30:02+00:00",
+    "points": 2,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "Markovian – keyless, Bitcoin-anchored provenance for AI agent outputs",
+    "url": "https://markovianprotocol.com",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:29:38+00:00",
+    "points": 1,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "Show HN: AI use cases companies are implementing",
+    "url": "https://www.okanode.com",
+    "summary": "I’ve been mapping AI use cases that companies are implementing.<p>So far I’ve mapped 2,000+ use cases and I’m making the first 950+ available on Okanode.<p>Each use case is structured around things like:\nWhat the company implemented\nWhat result was reported\nWhich industry and function it applies to\nHow it was implemented<p>I wanted a way to start the use case selection from real references instead of a blank page.<p>It is still an early version, so I would be interested in feedback on:<p>Is it useful?<p>okanode.com",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:28:32+00:00",
+    "points": 1,
+    "_source_collector": "hacker_news"
+  },
+  {
+    "title": "Apple's Tim Cook holds 'constructive' talks with EU tech chief over 'Siri AI'",
+    "url": "https://www.ft.com/content/807d25c3-f4ac-4402-b815-3aa91018237d",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "published_at": "2026-07-01T12:23:53+00:00",
+    "points": 1,
+    "_source_collector": "hacker_news"
+  },
+  {
     "title": "Show HN: I computed livability for all of Germany by rent, commute, and QoL",
     "url": "https://wohnortatlas.de/",
     "summary": "This project started with me wanting to find a nice place to live with my partner. I&#x27;m a data scientist by day so I thought I&#x27;d approach it systematically. When I showed it to my friends, many said they wanted to try it too, so I made it into an app and put it online. (-&gt; MIT licensed)<p>The app is German, but it&#x27;s translator friendly :)<p>Instead of a single &quot;best place&quot; ranking, it scores ~0.5 km2 hexes across Germany based on user preferences on a dozen or so liveability layers like rent, commute time, recreational potential, noise level, and many more. User preferences are reflected on the map by colorizing gradients and hovering tiles, updated live.<p>Some thoughts&#x2F;challenges along the way:<p>The mental framework: I approached the project with the assumption &quot;the market regulates&quot;, i.e. &quot;with enough axes, no place is inherently better than another&quot;. I quickly found out that most of the rent can be exlained as a resource negotiation over proximity to job sources and people - rather than the more elusive factors commonly shown in research to lead to a happier life such as low stress signals. The app now has a &#x27;default bundle&#x27; of QOL factors today that are underpriced, but it&#x27;s possible to disable this and differentiate places on just the axes of user preference.<p>Finding good data: It&#x27;s not enough to find data that&#x27;s 80% correct, since it might majorly misrepresent a place and you&#x27;ll immediately stop trusting the site. I&#x27;ve collected data from a large variety of public sources, including various german state departments, OpenStreetMap and WorldCover. Then, some python post processing on the data, and a final round of aggregation client side based on user preferences. I&#x27;m fairly confident in it now, but misrepresentations and misunderstandings remain the most likely points of criticism.<p>Rejection of data: I explored and ultimately rejected many data such as crime statistics, user ratings, accident statistics, air quality, radon measurements (and more...). Most rejections were made because of a lack of scientific evidence for their relevance. The axes of &quot;is this place well-received by inhabitants&quot; and &quot;would I feel safe here&quot; are probably the most glaring omissions of the software.<p>Making it fast enough: There are around 500k hexes, so I needed to come up with models that take under a day to compute on my laptop, and below a second to aggregate on the frontend. Some of the solutions include GPU rendering, an mx+b style approximation of reachability, aggregation of data through hot spots found by population peaks, aggressive caches and spatially-local windows for public transit, and so on. I&#x27;m amazed at how fast computers are that this is even possible today!<p>You can read more about the layers on the methods page (<a href=\"https:&#x2F;&#x2F;wohnortatlas.de&#x2F;method.html\" rel=\"nofollow\">https:&#x2F;&#x2F;wohnortatlas.de&#x2F;method.html</a>), or if you&#x27;re really curious, peek the source code itself on GitHub (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Ivorforce&#x2F;wohnortatlas\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Ivorforce&#x2F;wohnortatlas</a>).<p>Happy exploring! I&#x27;m <i>dying</i> to get some feedback.",
     "source": "Hacker News",
     "source_type": "aggregator",
     "published_at": "2026-07-01T12:11:41+00:00",
-    "points": 1,
+    "points": 3,
     "_source_collector": "hacker_news"
   },
   {
@@ -16,7 +86,7 @@
     "source": "Hacker News",
     "source_type": "aggregator",
     "published_at": "2026-07-01T12:10:22+00:00",
-    "points": 1,
+    "points": 3,
     "_source_collector": "hacker_news"
   },
   {
@@ -86,7 +156,7 @@
     "source": "Hacker News",
     "source_type": "aggregator",
     "published_at": "2026-07-01T10:51:39+00:00",
-    "points": 3,
+    "points": 4,
     "_source_collector": "hacker_news"
   },
   {
@@ -127,76 +197,6 @@
     "source_type": "aggregator",
     "published_at": "2026-07-01T10:04:47+00:00",
     "points": 3,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "Ask HN: How do you provide your AI agents with access to credentials/secrets?",
-    "url": "https://news.ycombinator.com/item?id=48744486",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T10:02:37+00:00",
-    "points": 2,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "Make AI Boring Again",
-    "url": "https://charity.wtf/2026/06/24/make-ai-boring-again-xpost/",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T10:01:47+00:00",
-    "points": 2,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "Apple accelerates app development with new intelligence frameworks",
-    "url": "https://www.apple.com/in/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T09:56:18+00:00",
-    "points": 1,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "AI Engineering Roadmap",
-    "url": "https://aiengineeringfromscratch.com/prereqs.html",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T09:48:29+00:00",
-    "points": 1,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "AI Agent vs. Cron",
-    "url": "https://news.ycombinator.com/item?id=48744381",
-    "summary": "Most use cases that ai agents are suggested for can be done with a cron that calls LLM for processing. I understand there are genuine use cases, but I dont get why all the fervor is about",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T09:45:55+00:00",
-    "points": 1,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "GLM-5.2's Code Reviews Are Only as Good as Your Prompt",
-    "url": "https://blog.kilo.ai/p/glm-52s-code-reviews-are-only-as",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T09:41:50+00:00",
-    "points": 3,
-    "_source_collector": "hacker_news"
-  },
-  {
-    "title": "Show HN: Bol.ai – Extract structured data from Bills of Lading",
-    "url": "https://bol.ai/",
-    "summary": "",
-    "source": "Hacker News",
-    "source_type": "aggregator",
-    "published_at": "2026-07-01T09:39:18+00:00",
-    "points": 1,
     "_source_collector": "hacker_news"
   },
   {
@@ -503,12 +503,12 @@
     "_source_collector": "google_news_rss"
   },
   {
-    "title": "AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTklxTWJwcms1UlBCeUYyTGtNTGFtdEtGcmR3bEJJWHY2VHRpbUJqR3lUdW13RkF6MWJ4SklkWEtEYUlOLURENnRDNWNjN1dCclZVVGNOQVV0OEg5U0gyY2pGWDVDY3JUR3lKelJGSHdxUUM1UXY2UXFpa09idjN1Z0ZLNFZWX2dmR1FyaDRrM2NVY2trNFJwbjJHdWZuYUUtck1rWU9VRWZEbV9kT2hXOUNxbm1iU3FwTlp3dzkzdUhQdw?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTklxTWJwcms1UlBCeUYyTGtNTGFtdEtGcmR3bEJJWHY2VHRpbUJqR3lUdW13RkF6MWJ4SklkWEtEYUlOLURENnRDNWNjN1dCclZVVGNOQVV0OEg5U0gyY2pGWDVDY3JUR3lKelJGSHdxUUM1UXY2UXFpa09idjN1Z0ZLNFZWX2dmR1FyaDRrM2NVY2trNFJwbjJHdWZuYUUtck1rWU9VRWZEbV9kT2hXOUNxbm1iU3FwTlp3dzkzdUhQdw?oc=5\" target=\"_blank\">AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+    "title": "Pope Leo denounces ‘culture of power’ driving rise of AI - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW5OY0J5WTgyZHNoNEFkcEoxa2VRa0p5bHdBcmxvMGRRSjBsQnd1blVqZ2FfbEFkRXZGYm1TZ0lIelFDdUhZRkN4eTUzaU15X1BZZEp6dEZjeGhBTmg5TTFCWmIybmhpMWdQaVFqVjA2WGd5VG5iRjlzaFVENzdNdUZuc1QzMXJmS0stTXZxeXJGVFUwSzF6N0NJQUtvWjBzSFE?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW5OY0J5WTgyZHNoNEFkcEoxa2VRa0p5bHdBcmxvMGRRSjBsQnd1blVqZ2FfbEFkRXZGYm1TZ0lIelFDdUhZRkN4eTUzaU15X1BZZEp6dEZjeGhBTmg5TTFCWmIybmhpMWdQaVFqVjA2WGd5VG5iRjlzaFVENzdNdUZuc1QzMXJmS0stTXZxeXJGVFUwSzF6N0NJQUtvWjBzSFE?oc=5\" target=\"_blank\">Pope Leo denounces ‘culture of power’ driving rise of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
     "source": "Google News",
     "source_type": "aggregator",
-    "published_at": "Mon, 22 Jun 2026 07:00:00 GMT",
+    "published_at": "Mon, 25 May 2026 07:00:00 GMT",
     "_source_collector": "google_news_rss"
   },
   {
@@ -521,12 +521,12 @@
     "_source_collector": "google_news_rss"
   },
   {
-    "title": "Pope Leo denounces ‘culture of power’ driving rise of AI - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW5OY0J5WTgyZHNoNEFkcEoxa2VRa0p5bHdBcmxvMGRRSjBsQnd1blVqZ2FfbEFkRXZGYm1TZ0lIelFDdUhZRkN4eTUzaU15X1BZZEp6dEZjeGhBTmg5TTFCWmIybmhpMWdQaVFqVjA2WGd5VG5iRjlzaFVENzdNdUZuc1QzMXJmS0stTXZxeXJGVFUwSzF6N0NJQUtvWjBzSFE?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW5OY0J5WTgyZHNoNEFkcEoxa2VRa0p5bHdBcmxvMGRRSjBsQnd1blVqZ2FfbEFkRXZGYm1TZ0lIelFDdUhZRkN4eTUzaU15X1BZZEp6dEZjeGhBTmg5TTFCWmIybmhpMWdQaVFqVjA2WGd5VG5iRjlzaFVENzdNdUZuc1QzMXJmS0stTXZxeXJGVFUwSzF6N0NJQUtvWjBzSFE?oc=5\" target=\"_blank\">Pope Leo denounces ‘culture of power’ driving rise of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+    "title": "AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTklxTWJwcms1UlBCeUYyTGtNTGFtdEtGcmR3bEJJWHY2VHRpbUJqR3lUdW13RkF6MWJ4SklkWEtEYUlOLURENnRDNWNjN1dCclZVVGNOQVV0OEg5U0gyY2pGWDVDY3JUR3lKelJGSHdxUUM1UXY2UXFpa09idjN1Z0ZLNFZWX2dmR1FyaDRrM2NVY2trNFJwbjJHdWZuYUUtck1rWU9VRWZEbV9kT2hXOUNxbm1iU3FwTlp3dzkzdUhQdw?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTklxTWJwcms1UlBCeUYyTGtNTGFtdEtGcmR3bEJJWHY2VHRpbUJqR3lUdW13RkF6MWJ4SklkWEtEYUlOLURENnRDNWNjN1dCclZVVGNOQVV0OEg5U0gyY2pGWDVDY3JUR3lKelJGSHdxUUM1UXY2UXFpa09idjN1Z0ZLNFZWX2dmR1FyaDRrM2NVY2trNFJwbjJHdWZuYUUtck1rWU9VRWZEbV9kT2hXOUNxbm1iU3FwTlp3dzkzdUhQdw?oc=5\" target=\"_blank\">AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
     "source": "Google News",
     "source_type": "aggregator",
-    "published_at": "Mon, 25 May 2026 07:00:00 GMT",
+    "published_at": "Mon, 22 Jun 2026 07:00:00 GMT",
     "_source_collector": "google_news_rss"
   },
   {
@@ -548,15 +548,6 @@
     "_source_collector": "google_news_rss"
   },
   {
-    "title": "Employers who laid off workers citing AI are already starting to regret it - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVFRZTh6TC1hUFh6OVhVLVZJYk1YTDdYR05KNU5rd3lXZTRNRWxYQjlvSWJidHZMcWt2UUo4eEtpTTAwakphdVhaVG5OdkxVX0luOUhMM01sSDlaYUw4WDJMcFBaNDU4V3R2U3RQUUJiRnFoaHFySXdqSFpid2pJY2c1MlZIUHBFd1B5VWVDRW1LZU9LM21WMU9mQ21wRG9GRDh2MWhhc9IBrAFBVV95cUxQQmNqWjlZTVNjM25PRXVpX0NOTF9WNVFLY1NsOE9hbEZWVGdYdTI2Q2h2RFJMU1NOTGJJNFZHMVdYdWRwc0tuNkpRbXRMa2hnNDBPVFpHbDdmRjVDQjlaZWJqMUhmZjBJQUFMaVo3ajZ3YlprQmxLSzFocWYyaGFWM01FcHgySV9tcmZRRWhrQ204aDJFYXlqTklQYzQ1Y3lzbmc5NC1VV0V2Qlk1?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVFRZTh6TC1hUFh6OVhVLVZJYk1YTDdYR05KNU5rd3lXZTRNRWxYQjlvSWJidHZMcWt2UUo4eEtpTTAwakphdVhaVG5OdkxVX0luOUhMM01sSDlaYUw4WDJMcFBaNDU4V3R2U3RQUUJiRnFoaHFySXdqSFpid2pJY2c1MlZIUHBFd1B5VWVDRW1LZU9LM21WMU9mQ21wRG9GRDh2MWhhc9IBrAFBVV95cUxQQmNqWjlZTVNjM25PRXVpX0NOTF9WNVFLY1NsOE9hbEZWVGdYdTI2Q2h2RFJMU1NOTGJJNFZHMVdYdWRwc0tuNkpRbXRMa2hnNDBPVFpHbDdmRjVDQjlaZWJqMUhmZjBJQUFMaVo3ajZ3YlprQmxLSzFocWYyaGFWM01FcHgySV9tcmZRRWhrQ204aDJFYXlqTklQYzQ1Y3lzbmc5NC1VV0V2Qlk1?oc=5\" target=\"_blank\">Employers who laid off workers citing AI are already starting to re",
-    "source": "Google News",
-    "source_type": "aggregator",
-    "published_at": "Wed, 01 Jul 2026 04:37:25 GMT",
-    "_source_collector": "google_news_rss"
-  },
-  {
     "title": "NSF Prepares To Announce Artificial Intelligence Coordination Hubs - AFCEA International",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFZTOE9fclJSWkJIVmR5cl95NVhBXy1iVjl1Qk80dDhya0tXTC12Slh2cXBnbjJOVGhNcHFEcEJRSWpqb2I2dEM4QTl1eGVOdnczRlFPLS1GZHhKQTJyZ1VmWnFsVkZTcllONk1XUWZ4ZWZkVGtzOXJ1Z3BOR0tSeERzeV9lUjcydHluYXViMHdhc3pnSVY2Yng4LUpMSHpLdFdIMExBOUI2amR0T0JvM2dB?oc=5",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxObFZTOE9fclJSWkJIVmR5cl95NVhBXy1iVjl1Qk80dDhya0tXTC12Slh2cXBnbjJOVGhNcHFEcEJRSWpqb2I2dEM4QTl1eGVOdnczRlFPLS1GZHhKQTJyZ1VmWnFsVkZTcllONk1XUWZ4ZWZkVGtzOXJ1Z3BOR0tSeERzeV9lUjcydHluYXViMHdhc3pnSVY2Yng4LUpMSHpLdFdIMExBOUI2amR0T0JvM2dB?oc=5\" target=\"_blank\">NSF Prepares To Announce Artificial Intelligence Coordination Hubs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFCEA International</font>",
@@ -566,21 +557,12 @@
     "_source_collector": "google_news_rss"
   },
   {
-    "title": "Bailey campaign embraces artificial intelligence in new era of politics - NPR Illinois",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXVrSXhJN18yUzdVLS03NS15SDZsekQ2ZjRfMHBVdEtEczQzdlBFNHE5MHVmUTdoaWNSMVVvX3lmRlV3U1BISmhaUWVBakt1bG14eWNLdFkxSTdwYWxOc0tiSjRMVXBUQWFGOUhvNjBObVI2UXN1LWs5bDVoWlFweXZYa1hRQ1RpYkZKb21NZTRqVmlFY3F1aFZMQ0REa2N3SUp1ajVyd2sxRC1nUWpUb0ZKeWRjYXFMVHh2UlhoU1VsVkF6VW9la3RB?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXVrSXhJN18yUzdVLS03NS15SDZsekQ2ZjRfMHBVdEtEczQzdlBFNHE5MHVmUTdoaWNSMVVvX3lmRlV3U1BISmhaUWVBakt1bG14eWNLdFkxSTdwYWxOc0tiSjRMVXBUQWFGOUhvNjBObVI2UXN1LWs5bDVoWlFweXZYa1hRQ1RpYkZKb21NZTRqVmlFY3F1aFZMQ0REa2N3SUp1ajVyd2sxRC1nUWpUb0ZKeWRjYXFMVHh2UlhoU1VsVkF6VW9la3RB?oc=5\" target=\"_blank\">Bailey campaign embraces artificial intelligence in new era of politics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR Illinois</font>",
+    "title": "Employers who laid off workers citing AI are already starting to regret it - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVFRZTh6TC1hUFh6OVhVLVZJYk1YTDdYR05KNU5rd3lXZTRNRWxYQjlvSWJidHZMcWt2UUo4eEtpTTAwakphdVhaVG5OdkxVX0luOUhMM01sSDlaYUw4WDJMcFBaNDU4V3R2U3RQUUJiRnFoaHFySXdqSFpid2pJY2c1MlZIUHBFd1B5VWVDRW1LZU9LM21WMU9mQ21wRG9GRDh2MWhhc9IBrAFBVV95cUxQQmNqWjlZTVNjM25PRXVpX0NOTF9WNVFLY1NsOE9hbEZWVGdYdTI2Q2h2RFJMU1NOTGJJNFZHMVdYdWRwc0tuNkpRbXRMa2hnNDBPVFpHbDdmRjVDQjlaZWJqMUhmZjBJQUFMaVo3ajZ3YlprQmxLSzFocWYyaGFWM01FcHgySV9tcmZRRWhrQ204aDJFYXlqTklQYzQ1Y3lzbmc5NC1VV0V2Qlk1?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVFRZTh6TC1hUFh6OVhVLVZJYk1YTDdYR05KNU5rd3lXZTRNRWxYQjlvSWJidHZMcWt2UUo4eEtpTTAwakphdVhaVG5OdkxVX0luOUhMM01sSDlaYUw4WDJMcFBaNDU4V3R2U3RQUUJiRnFoaHFySXdqSFpid2pJY2c1MlZIUHBFd1B5VWVDRW1LZU9LM21WMU9mQ21wRG9GRDh2MWhhc9IBrAFBVV95cUxQQmNqWjlZTVNjM25PRXVpX0NOTF9WNVFLY1NsOE9hbEZWVGdYdTI2Q2h2RFJMU1NOTGJJNFZHMVdYdWRwc0tuNkpRbXRMa2hnNDBPVFpHbDdmRjVDQjlaZWJqMUhmZjBJQUFMaVo3ajZ3YlprQmxLSzFocWYyaGFWM01FcHgySV9tcmZRRWhrQ204aDJFYXlqTklQYzQ1Y3lzbmc5NC1VV0V2Qlk1?oc=5\" target=\"_blank\">Employers who laid off workers citing AI are already starting to re",
     "source": "Google News",
     "source_type": "aggregator",
-    "published_at": "Tue, 30 Jun 2026 18:38:00 GMT",
-    "_source_collector": "google_news_rss"
-  },
-  {
-    "title": "Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging - Radiology Business",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXlocXFqYjMycjc0Ny1YN2h4LW51M1dfZzVRZXZKSDBsM0VQeGZ4Wi1rYXVBbmhMckhXYnNiTzlvZ2VJcTNvRGRHa0VwYXBSYUhnVHFuWGFqaWxKVE5VMHJsOHctNThjSjhiRzJJRmx0MFhJUUIzU1Qxb0w5b0c5RS1RdEV2ZHpycnVIR0h6TmJibjY3cHhfbTI3XzhnY2lBZFctSlVxMnMzUmFyV3lXaS1EbThqMVJVT2JTT1NsTjRiMUNOZTk1VnhR?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXlocXFqYjMycjc0Ny1YN2h4LW51M1dfZzVRZXZKSDBsM0VQeGZ4Wi1rYXVBbmhMckhXYnNiTzlvZ2VJcTNvRGRHa0VwYXBSYUhnVHFuWGFqaWxKVE5VMHJsOHctNThjSjhiRzJJRmx0MFhJUUIzU1Qxb0w5b0c5RS1RdEV2ZHpycnVIR0h6TmJibjY3cHhfbTI3XzhnY2lBZFctSlVxMnMzUmFyV3lXaS1EbThqMVJVT2JTT1NsTjRiMUNOZTk1VnhR?oc=5\" target=\"_blank\">Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radiology Business</font>",
-    "source": "Google News",
-    "source_type": "aggregator",
-    "published_at": "Wed, 01 Jul 2026 06:10:50 GMT",
+    "published_at": "Wed, 01 Jul 2026 04:37:25 GMT",
     "_source_collector": "google_news_rss"
   },
   {
@@ -593,12 +575,39 @@
     "_source_collector": "google_news_rss"
   },
   {
-    "title": "AI explained: Why the world needs to act now - UN News",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jaU5lV3pTT2hoUFhFa3loRVdPRXVaZEhlcW9IZ19PaF9BLXozMU1GVkI5dHRERWlMNVdsUkFISlZzNUlCcFBfTDFBM2JKRTVTckN4R3dRUQ?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jaU5lV3pTT2hoUFhFa3loRVdPRXVaZEhlcW9IZ19PaF9BLXozMU1GVkI5dHRERWlMNVdsUkFISlZzNUlCcFBfTDFBM2JKRTVTckN4R3dRUQ?oc=5\" target=\"_blank\">AI explained: Why the world needs to act now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+    "title": "Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging - Radiology Business",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXlocXFqYjMycjc0Ny1YN2h4LW51M1dfZzVRZXZKSDBsM0VQeGZ4Wi1rYXVBbmhMckhXYnNiTzlvZ2VJcTNvRGRHa0VwYXBSYUhnVHFuWGFqaWxKVE5VMHJsOHctNThjSjhiRzJJRmx0MFhJUUIzU1Qxb0w5b0c5RS1RdEV2ZHpycnVIR0h6TmJibjY3cHhfbTI3XzhnY2lBZFctSlVxMnMzUmFyV3lXaS1EbThqMVJVT2JTT1NsTjRiMUNOZTk1VnhR?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXlocXFqYjMycjc0Ny1YN2h4LW51M1dfZzVRZXZKSDBsM0VQeGZ4Wi1rYXVBbmhMckhXYnNiTzlvZ2VJcTNvRGRHa0VwYXBSYUhnVHFuWGFqaWxKVE5VMHJsOHctNThjSjhiRzJJRmx0MFhJUUIzU1Qxb0w5b0c5RS1RdEV2ZHpycnVIR0h6TmJibjY3cHhfbTI3XzhnY2lBZFctSlVxMnMzUmFyV3lXaS1EbThqMVJVT2JTT1NsTjRiMUNOZTk1VnhR?oc=5\" target=\"_blank\">Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radiology Business</font>",
     "source": "Google News",
     "source_type": "aggregator",
-    "published_at": "Wed, 01 Jul 2026 09:00:00 GMT",
+    "published_at": "Wed, 01 Jul 2026 06:10:50 GMT",
+    "_source_collector": "google_news_rss"
+  },
+  {
+    "title": "AI can increase productivity, but can't replace human purpose | Opinion - The Oklahoman",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMDZSSW1LQk9HRlJMdnc3VGh5ZHJ3RlI0Zi1haGVIZ2FKb0t0cTVhTW1ZMDFVTXl0NVI0TW80TURPSE41MVJmYmxJWFVhcnZ3eTB6SGlDODk1cU5ZYk56NVkySFZiRXAzNlhDcDMzQlB6TDgyY2Q0RGs1T0RiMjNNVXE1YXNzVmw2X1pUSE93amRyVUh3aG9kNXY5ZnFOcmdKblJTZUVaLU4xaVkwVklwandaUEZ0S3ItbFlraDR6MldpSEZ4b0NoMDRzNWNXX1VCdjd5V0JQZFBGR1hFR2VMU0g5RDlseXREWlJUZg?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMDZSSW1LQk9HRlJMdnc3VGh5ZHJ3RlI0Zi1haGVIZ2FKb0t0cTVhTW1ZMDFVTXl0NVI0TW80TURPSE41MVJmYmxJWFVhcnZ3eTB6SGlDODk1cU5ZYk56NVkySFZiRXAzNlhDcDMzQlB6TDgyY2Q0RGs1T0RiMjNNVXE1YXNzVmw2X1pUSE93amRyVUh3aG9kNXY5ZnFOcmdKblJTZUVaLU4xaVkwVklwandaUEZ0S3ItbFlraDR6MldpSEZ4b0NoMDRzNWNXX1VCdjd5V0JQZFBGR1hFR2VMU0g5RDlseXREWlJUZg?oc=5\" target=\"_blank\">AI can increase productivity, but can't replace human purpose | Opinion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Oklahoman</font>",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "published_at": "Wed, 01 Jul 2026 11:45:00 GMT",
+    "_source_collector": "google_news_rss"
+  },
+  {
+    "title": "A Pilot Study on the Efficacy of Artificial Intelligence-Driven Monocular Three-Dimensional Conversion for Endoscopic Spatial Perception - Cureus",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUVBNZ0pRa3ZmaHROS1lEOEZTUUJ2TmlYZ3dtWG03WVd0Q1hNNTJ4Z1ItalhyN1hHSmgzRXRDdmtaNTF3ZnNhMVRvZTNDZF9OcmluQjhxZUgyMUNTLTU1dFpIX0NjT0VnTGo2S1pKaWJ6aUVGVGkxMXpWWmN2ZHkwSzR4WkNNaFoxdEI5R2ZzU0ZPVGdXZk5EMVRaQXItbW91eUk5dDlFTlkyZDc2S0RJU2JZTFZDcWJ6UEtKZ3JPdXlMX1pGbkI0VEFBYnVTMUdxNGYwcEJMVG9yNk1Jc2pqc0RIb2YwWTUweWN0Y3JybTF0aktMUFZWYjZQYUhmYzNvSWRRTEhB?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxNUVBNZ0pRa3ZmaHROS1lEOEZTUUJ2TmlYZ3dtWG03WVd0Q1hNNTJ4Z1ItalhyN1hHSmgzRXRDdmtaNTF3ZnNhMVRvZTNDZF9OcmluQjhxZUgyMUNTLTU1dFpIX0NjT0VnTGo2S1pKaWJ6aUVGVGkxMXpWWmN2ZHkwSzR4WkNNaFoxdEI5R2ZzU0ZPVGdXZk5EMVRaQXItbW91eUk5dDlFTlkyZDc2S0RJU2JZTFZDcWJ6UEtKZ3JPdXlMX1pGbkI0VEFBYnVTMUdxNGYwcEJMVG9yNk1Jc2pqc0RIb2YwWTUweWN0Y3JybTF0aktMUFZWYjZQYUhmYzNvSWRRTEhB?oc=5\" target=\"_blank\">A Pilot Study on the Efficacy of Artificial Intelligence-Driven Monocular Three-Dimensional Conversion for Endoscopic Spatial Perception</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">C",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "published_at": "Wed, 01 Jul 2026 08:00:24 GMT",
+    "_source_collector": "google_news_rss"
+  },
+  {
+    "title": "AI Center Stage in New Federal Science, Intelligence Initiatives - GovCIO Media & Research",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNm1KTDNuOWlSZHY0dEEwUzdOVUFOVE5pdndoc2J5XzZrYS1xbWNQSzFGOUc4WHcxNjV1dUJqdHVGdjBOYXFjUGRnYXVhYUxud1JCcDFQellrTXV2MU1USGc3d2FSNlgxNVhhQ0FQbHhrVG56VS1VNFZwVVRHLVdadnY4d0gzUG04MnpqUnAxVU0yUQ?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQNm1KTDNuOWlSZHY0dEEwUzdOVUFOVE5pdndoc2J5XzZrYS1xbWNQSzFGOUc4WHcxNjV1dUJqdHVGdjBOYXFjUGRnYXVhYUxud1JCcDFQellrTXV2MU1USGc3d2FSNlgxNVhhQ0FQbHhrVG56VS1VNFZwVVRHLVdadnY4d0gzUG04MnpqUnAxVU0yUQ?oc=5\" target=\"_blank\">AI Center Stage in New Federal Science, Intelligence Initiatives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovCIO Media & Research</font>",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "published_at": "Tue, 30 Jun 2026 23:50:05 GMT",
     "_source_collector": "google_news_rss"
   },
   {
@@ -608,15 +617,6 @@
     "source": "Google News",
     "source_type": "aggregator",
     "published_at": "Wed, 01 Jul 2026 09:07:45 GMT",
-    "_source_collector": "google_news_rss"
-  },
-  {
-    "title": "The Fourth Amendment Gap in the National AI Framework - The Regulatory Review",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1VZMl9Telk1cG15Um1wLWZfWm1lMExJSWpLMkdvY3d4OGxBUXBOMXhvckZUanJmWFZmcUxhOU02c0hlMXYzTnZqVzVYZlRDUVp1dEJXZC1maDNrMUJmTl9jcGQ3Mk9QZnc3SzRhUkZXYWo2eldtUlBGM1l5RTVYQk9iMy1Ud1hXNVFrZmV2NUlhdmhpanU1dHI2cmZjYjllNExV?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1VZMl9Telk1cG15Um1wLWZfWm1lMExJSWpLMkdvY3d4OGxBUXBOMXhvckZUanJmWFZmcUxhOU02c0hlMXYzTnZqVzVYZlRDUVp1dEJXZC1maDNrMUJmTl9jcGQ3Mk9QZnc3SzRhUkZXYWo2eldtUlBGM1l5RTVYQk9iMy1Ud1hXNVFrZmV2NUlhdmhpanU1dHI2cmZjYjllNExV?oc=5\" target=\"_blank\">The Fourth Amendment Gap in the National AI Framework</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Regulatory Review</font>",
-    "source": "Google News",
-    "source_type": "aggregator",
-    "published_at": "Wed, 01 Jul 2026 04:13:05 GMT",
     "_source_collector": "google_news_rss"
   },
   {
@@ -761,7 +761,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-19T16:19:37Z",
-    "stars": 1113,
+    "stars": 1116,
     "_source_collector": "github_trending"
   },
   {
@@ -771,7 +771,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-19T13:24:44Z",
-    "stars": 987,
+    "stars": 988,
     "_source_collector": "github_trending"
   },
   {
@@ -791,7 +791,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-30T01:04:13Z",
-    "stars": 677,
+    "stars": 679,
     "_source_collector": "github_trending"
   },
   {
@@ -811,7 +811,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-19T20:36:41Z",
-    "stars": 642,
+    "stars": 643,
     "_source_collector": "github_trending"
   },
   {
@@ -841,7 +841,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-28T19:30:36Z",
-    "stars": 495,
+    "stars": 505,
     "_source_collector": "github_trending"
   },
   {
@@ -851,7 +851,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-26T05:50:51Z",
-    "stars": 490,
+    "stars": 491,
     "_source_collector": "github_trending"
   },
   {
@@ -871,7 +871,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-26T05:59:56Z",
-    "stars": 381,
+    "stars": 382,
     "_source_collector": "github_trending"
   },
   {
@@ -881,7 +881,7 @@
     "source": "GitHub Trending",
     "source_type": "official",
     "published_at": "2026-06-16T17:18:50Z",
-    "stars": 367,
+    "stars": 371,
     "_source_collector": "github_trending"
   },
   {

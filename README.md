@@ -21,11 +21,12 @@ daily_insight/
 ├── schema.py            # 数据模型（Schema）定义
 ├── collector.py         # 多源数据采集器
 ├── processor.py         # 数据清洗与结构化抽取
-├── ai_client.py         # DeepSeek API 客户端
+├── ai_client.py         # LLM API 客户端（OpenAI 兼容格式）
 ├── visualizer.py        # 可视化图表生成
 ├── reporter.py          # 日报报告生成（Markdown）
 ├── pipeline.py          # 完整流水线编排
 ├── cli.py               # 命令行入口（Click）
+├── config.toml          # LLM 配置（默认使用 DeepSeek）
 ├── data/                # 缓存数据目录
 │   ├── raw_news.json         # 原始新闻数据
 │   └── structured_news.json  # 结构化新闻数据
@@ -58,16 +59,20 @@ README.md                # 本文件
 uv sync
 ```
 
-### 设置 API Key（可选）
+### 配置 LLM
 
-```bash
-# 方式1：环境变量（推荐）
-export DEEPSEEK_API_KEY="sk-your-key"
+系统默认使用 DeepSeek API，通过 `daily_insight/config.toml` 配置（OpenAI 兼容格式）。
 
-# 方式2：配置文件
-cp daily_insight/config.example.json daily_insight/config.json
-# 编辑 config.json 填入你的 Key
+**默认配置**（开箱即用，自动读取环境变量）：
+```toml
+[llm]
+base_url = "https://api.deepseek.com/v1"
+api_key = "${DEEPSEEK_API_KEY}"
+model = "deepseek-chat"
 ```
+
+`api_key` 支持 `${VAR}` 语法引用环境变量，也可直接填写明文密钥。
+如需切换其他 OpenAI 兼容 API，修改 `base_url` 和 `model` 即可。
 
 ### 运行
 
@@ -140,10 +145,15 @@ uv run run.py show-outputs
 
 数据模型设计遵循以下原则：
 
-- **分层明确**：`NewsItem`（单条新闻）→ `AnalysisReport`（分析报告）→ `DailyInsight`（完整日报）
-- **字段有业务含义**：`impact_score`、`sentiment_score` 等量化字段为分析提供数据支撑
-- **实体抽取字段**：`companies`、`key_persons`、`key_technologies` 便于趋势追踪
-- **类别枚举**：`Category` 枚举涵盖技术、商业、政策、研究、社会五大维度
+- **分层明确**：`NewsItem`（单条新闻）→ `AnalysisReport`（分析报告）→ `DailyInsight`（完整日报），每层聚焦不同抽象级别
+- **字段有业务含义**：`impact_score`（影响力评分 0-10）、`sentiment_score`（情感分数 -1~1）等量化字段为后续分析提供数据支撑，而非简单文本摘要
+- **实体抽取字段**：`companies`、`key_persons`、`key_technologies` 便于跨新闻的趋势追踪和关联分析
+- **类别枚举**：`Category` 枚举涵盖技术突破、商业融资、政策监管、学术研究、社会影响五大维度，覆盖 AI 行业全貌
+- **序列化兼容**：保存时枚举→value、datetime→isoformat，加载时通过 dacite `type_hooks` + `cast` 一步反序列化，确保数据交换的健壮性
+
+### 为什么不能只用摘要？
+
+纯摘要（summary）丢失了结构化信息，难以进行量化分析（如统计情感分布、影响力排序、公司提及频次等）。结构化抽取使系统能从"看了什么新闻"升级为"新闻在哪些维度上有什么特征"，为后续的热点聚合、趋势判断、风险识别提供数据基础。
 
 ---
 
@@ -156,24 +166,33 @@ uv run run.py show-outputs
 | 结构化信息抽取 | DeepSeek Chat | 对每批 5 条新闻提取类别、情感、实体等 |
 | 分析报告生成 | DeepSeek Chat | 基于结构化数据生成热点、趋势、风险分析 |
 
+### 为什么分批处理？（满足题目要求的关键设计）
+
+题目明确要求**不允许将原始数据直接"一次性丢给AI"让其生成全部结果**。为此系统设计了：
+1. **规则前置过滤**：先用关键词规则对每条新闻做初步分类（类别、情感基线），不依赖 AI
+2. **分批 AI 抽取**：每批仅 5 条，分批调用 DeepSeek API 进行结构化增强（类别精调、情感评分、实体提取）
+3. **统计汇总再分析**：先汇总结构化的统计信息（类别分布、词频等），再将统计摘要 + 结构化字段传给 AI 生成报告，而非直接丢原始文本
+
+这样 AI 在每个环节处理的信息量都有限且聚焦，避免了"一次丢给 AI"的问题。
+
 ### Prompt 设计
 
-**结构化抽取 Prompt**：
+**结构化抽取 Prompt**（每批 5 条）：
 - 明确指定每条新闻需要抽取的字段（category, sentiment, companies 等）
 - 限制输出为纯 JSON 数组，便于程序化处理
 - 给出分类选项和评分范围，减少自由度
 
-**分析报告 Prompt**：
+**分析报告 Prompt**（基于结构化数据）：
 - 只传结构化后的字段（类别、评分、标签等），不传原始文本
 - 附带统计摘要（类别分布、情感分布、词频等）
 - 要求 JSON 格式输出，包含热点事件、深度分析、趋势判断、风险/机会
 
 ### 错误处理
 
-- API 调用失败时自动重试（由 httpx 处理）
-- JSON 解析失败时记录错误并返回 None
+- API 调用失败时记录错误并跳过该批（单批失败不影响其他批次）
+- JSON 解析失败时记录错误并返回 None，由调用方决定是否降级
 - 整个 AI 环节失败时触发降级模式（规则引擎生成简化报告）
-- 分批处理保证单批失败不影响其他批次
+- 数据清洗阶段时间解析失败则跳过该条新闻，不使用默认值凑合
 
 ---
 
@@ -230,17 +249,63 @@ Step 6: 可视化与日报输出
 
 ---
 
-## 输出示例
+## 输出示例（2026-07-01）
 
-详见 `daily_insight/output/daily_report_2026-07-01.md`，包含：
+以下为本系统在 2026 年 7 月 1 日生成的完整日报摘要。
 
-- **数据概览**：95 条新闻，7 个数据源
-- **5 大热点事件**：AI Agent 生态爆发、AI 安全与伦理、大模型竞赛、AI 投资、研究前沿
-- **3 篇深度分析**：Agent 生态、安全治理、模型竞争
-- **4 条趋势判断**：技术、应用、政策、资本
-- **4 个风险/机会提示**：安全漏洞、监管不确定性、Agent 创业窗口、垂直行业蓝海
-- **6 张可视化图表**
-- **完整新闻列表**
+### 📊 数据概览
+
+| 指标 | 数值 |
+|------|------|
+| 采集新闻数 | 95 条 |
+| 数据源 | 7 个（Hacker News、HN Top、TechCrunch、Google News、arXiv cs.AI、arXiv cs.LG、GitHub Trending） |
+| 类别分布 | 技术突破 40、学术研究 26、社会影响 11、政策监管 10、商业融资 7、其他 1 |
+| 情感倾向 | 正面 43、中性 37、负面 15 |
+
+### 🔥 热点事件 Top 5
+
+| 排名 | 事件 | 影响力 |
+|------|------|--------|
+| #1 | AI Agent 生态爆发：从工具到自主系统的全面进化 | 核心技术趋势 |
+| #2 | AI 安全与伦理警钟长鸣：数据投毒、价值观偏差与监管博弈 | 全球治理议题 |
+| #3 | AI 芯片与基础设施竞争白热化：新玩家崛起与成本优化 | 产业格局重塑 |
+| #4 | AI 在科学研究中的应用深化：从辅助工具到核心方法论 | 科研范式变革 |
+| #5 | AI 对就业与经济的双重影响：裁员与生产力提升并存 | 社会经济影响 |
+
+### 📝 深度分析
+
+1. **AI Agent 生态的全面爆发**：从概念验证到规模化部署，Agent 正在重塑软件行业
+2. **AI 安全与伦理转折点**：从学术警告到政策行动，全球治理框架加速形成
+3. **AI 芯片的"去 Nvidia 化"趋势**：成本下降与生态多元化带来新机遇
+
+### 🔮 趋势判断
+
+- **技术**：Agent 从单一任务向多步骤自主决策演进
+- **应用**：垂直行业 AI 解决方案加速落地
+- **政策**：全球监管态度分化（限制与放松并存）
+- **资本**：投资方向从"大模型"向"基础设施和应用层"转移
+
+### ⚠️ 风险与机会
+
+| 类型 | 内容 |
+|------|------|
+| 🔴 风险 | AI Agent 自主性失控 |
+| 🔴 风险 | LLM 数据投毒与模型安全漏洞 |
+| 🟢 机会 | AI 驱动的科学研究加速 |
+| 🟢 机会 | AI 基础设施成本下降带来的民主化机遇 |
+
+### 📈 可视化图表
+
+| 图表 | 说明 |
+|------|------|
+| ![类别分布](daily_insight/output/category_distribution.png) | AI 新闻类别分布 |
+| ![情感分析](daily_insight/output/sentiment_analysis.png) | 新闻情感倾向 |
+| ![影响力 Top10](daily_insight/output/impact_top10.png) | 影响力评分最高的 10 条新闻 |
+| ![来源分布](daily_insight/output/source_distribution.png) | 新闻来源分布 |
+| ![公司 Top10](daily_insight/output/top_companies.png) | 最受关注的公司/组织 |
+| ![技术关键词 Top10](daily_insight/output/top_technologies.png) | 最热门的技术关键词 |
+
+> 完整日报内容详见 [`daily_insight/output/daily_report_2026-07-01.md`](daily_insight/output/daily_report_2026-07-01.md)
 
 ---
 
