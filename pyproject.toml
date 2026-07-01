@@ -1,0 +1,17 @@
+[project]
+name = "tong"
+version = "0.1.0"
+description = "AI舆情分析日报系统 - 从每日新闻中提取结构化洞察，生成分析报告与可视化"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.4.2",
+    "dacite>=1.9.2",
+    "feedparser>=6.0.12",
+    "httpx>=0.28.1",
+    "jinja2>=3.1.6",
+    "loguru>=0.7.3",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "rich>=15.0.0",
+]

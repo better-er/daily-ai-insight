@@ -1,0 +1,2608 @@
+[
+  {
+    "id": "news_0000",
+    "title": "Show HN: I computed livability for all of Germany by rent, commute, and QoL",
+    "summary": "This project started with me wanting to find a nice place to live with my partner. I&#x27;m a data scientist by day so I thought I&#x27;d approach it systematically. When I showed it to my friends, many said they wanted to try it too, so I made it into an app and put it online. (-&gt; MIT licensed)The app is German, but it&#x27;s translator friendly :)Instead of a single &quot;best place&quot; ranking, it scores ~0.5 km2 hexes across Germany based on user preferences on a dozen or so liveability layers like rent, commute time, recreational potential, noise level, and many more. User preferences are reflected on the map by colorizing gradients and hovering tiles, updated live.Some thoughts&#x2F;challenges along the way:The mental framework: I approached the project with the assumption &quot;the market regulates&quot;, i.e. &quot;with enough axes, no place is inherently better than another&quot;. I quickly found out that most of the rent can be exlained as a resource negotiation over proximity to job sources and people - rather than the more elusive factors commonly shown in research to lead to a happier life such as low stress signals. The app now has a &#x27;default bundle&#x27; of",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://wohnortatlas.de/",
+    "published_at": "2026-07-01 12:11:41+00:00",
+    "collected_at": "2026-07-01 12:27:02.457653+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "data science",
+      "livability scoring",
+      "GIS"
+    ],
+    "tags": [
+      "livability",
+      "Germany",
+      "data-driven",
+      "app",
+      "open source"
+    ]
+  },
+  {
+    "id": "news_0001",
+    "title": "Show HN: Bookmarker is now a macOS app  On-device AI. Local. Private",
+    "summary": "And no subscription. Single payment. Yours forever. As it should be.",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://bookmarker.cc",
+    "published_at": "2026-07-01 12:10:22+00:00",
+    "collected_at": "2026-07-01 12:27:02.457673+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.9,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "on-device AI",
+      "local AI",
+      "privacy"
+    ],
+    "tags": [
+      "macOS",
+      "AI",
+      "privacy",
+      "bookmarking",
+      "subscription-free"
+    ]
+  },
+  {
+    "id": "news_0002",
+    "title": "The Spanish government asks public companies not to contract with Palantir",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.democrata.es/en/digital-ai/spain-also-stops-peter-thiel-moncloa-asks-public-companies-not-to-contract-with-the-giant-palantir/",
+    "published_at": "2026-07-01 11:50:45+00:00",
+    "collected_at": "2026-07-01 12:27:02.457683+00:00",
+    "category": "policy",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 7.0,
+    "companies": [
+      "Palantir"
+    ],
+    "key_persons": [],
+    "key_technologies": [],
+    "tags": [
+      "Spain",
+      "government",
+      "contract",
+      "Palantir",
+      "policy"
+    ]
+  },
+  {
+    "id": "news_0003",
+    "title": "On Generative AI and Software Engineering",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://streanga.com/blog/on-generative-ai-and-software-engineering/",
+    "published_at": "2026-07-01 11:38:40+00:00",
+    "collected_at": "2026-07-01 12:27:02.457690+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "generative AI",
+      "software engineering"
+    ],
+    "tags": [
+      "AI",
+      "software engineering",
+      "generative AI",
+      "discussion"
+    ]
+  },
+  {
+    "id": "news_0004",
+    "title": "The AI Fishing Guide: Every Bassfinity Tool, One Conversation",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.bassfinity.com/blog/ai-fishing-guide-launch-every-tool-one-conversation",
+    "published_at": "2026-07-01 11:33:53+00:00",
+    "collected_at": "2026-07-01 12:27:02.457696+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 4.0,
+    "companies": [
+      "Bassfinity"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI",
+      "conversational AI"
+    ],
+    "tags": [
+      "fishing",
+      "AI",
+      "tool",
+      "Bassfinity",
+      "conversation"
+    ]
+  },
+  {
+    "id": "news_0005",
+    "title": "Emergence World: A Laboratory for Evaluating Long-Horizon Agent Autonomy",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.emergence.ai/blog/emergence-world-a-laboratory-for-evaluating-long-horizon-agent-autonomy",
+    "published_at": "2026-07-01 11:25:58+00:00",
+    "collected_at": "2026-07-01 12:27:02.457703+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agent",
+      "autonomy",
+      "long-horizon"
+    ],
+    "tags": [
+      "AI agent",
+      "autonomy evaluation",
+      "research",
+      "laboratory"
+    ]
+  },
+  {
+    "id": "news_0006",
+    "title": "Show HN: SlopenClaw, an AI agent that procrastinates for you",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://slopenclaw.com/",
+    "published_at": "2026-07-01 11:12:28+00:00",
+    "collected_at": "2026-07-01 12:27:02.457710+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 4.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agent",
+      "procrastination"
+    ],
+    "tags": [
+      "AI agent",
+      "procrastination",
+      "productivity",
+      "humor"
+    ]
+  },
+  {
+    "id": "news_0007",
+    "title": "Why your AI bill is bigger than it should be",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://leaddev.com/ai/why-your-ai-bill-is-bigger-than-it-should-be",
+    "published_at": "2026-07-01 10:54:07+00:00",
+    "collected_at": "2026-07-01 12:27:02.457716+00:00",
+    "category": "business",
+    "sentiment": "negative",
+    "sentiment_score": -0.5,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI",
+      "cost optimization"
+    ],
+    "tags": [
+      "AI cost",
+      "billing",
+      "optimization",
+      "business"
+    ]
+  },
+  {
+    "id": "news_0008",
+    "title": "Opinion: I Was Not Allowed to Type Prompts into ChatGPT During My Chalk Talk",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://inpreparation.substack.com/p/opinion-i-was-not-allowed-to-type",
+    "published_at": "2026-07-01 10:51:39+00:00",
+    "collected_at": "2026-07-01 12:27:02.457722+00:00",
+    "category": "social",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 5.0,
+    "companies": [
+      "OpenAI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "ChatGPT",
+      "AI in education"
+    ],
+    "tags": [
+      "AI in education",
+      "chalk talk",
+      "restriction",
+      "opinion"
+    ]
+  },
+  {
+    "id": "news_0009",
+    "title": "BIS Annual Report AI Scenarios",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.bis.org/publ/arpdf/ar2026e1.htm",
+    "published_at": "2026-07-01 10:43:01+00:00",
+    "collected_at": "2026-07-01 12:27:02.457727+00:00",
+    "category": "policy",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 8.0,
+    "companies": [
+      "BIS"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI scenarios",
+      "financial regulation"
+    ],
+    "tags": [
+      "BIS",
+      "AI scenarios",
+      "annual report",
+      "regulation"
+    ]
+  },
+  {
+    "id": "news_0010",
+    "title": "Show HN: I built an automated productivity system (Telegram –> Notion)",
+    "summary": "I built a system that captures notes&#x2F;ideas&#x2F;tasks in Telegram and auto-triages into an organised Notion workspace. Offering 5 free builds.I built this system for myself initially to help me keep track of the many projects I work on. It lets me quickly capture tasks and ideas without friction and then automatically categorises it all for me in my Notion workspace.What it does:- You send anything to a Telegram bot (a task, an idea, a random thought).- An AI triage layer classifies it, tags it to the right project, and writes it into my Notion workspace automatically.- Every morning I get a briefing of what&#x27;s due today, overdue and other things in my list for the week or a random idea from my ideas database.- Every fortnight I get a Sprint Memo in Notion as well, which is a written review of what got done, what&#x27;s stalled, what to focus on next (taking into account previous memos as well).I&#x27;ve been running it daily across my own projects and it works really for me, so I&#x27;ve now turned it into a done-for-you build service called SinghOS.Build Process:We&#x27;ll have a 30-minute consult to talk through what projects your working on, how you work and how the sy",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://singhos.com/",
+    "published_at": "2026-07-01 10:40:29+00:00",
+    "collected_at": "2026-07-01 12:27:02.457776+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 6.0,
+    "companies": [
+      "Telegram",
+      "Notion"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI triage",
+      "automation",
+      "productivity system"
+    ],
+    "tags": [
+      "productivity",
+      "automation",
+      "AI",
+      "Telegram bot",
+      "Notion"
+    ]
+  },
+  {
+    "id": "news_0011",
+    "title": "MacBook Air M4 for development: 1 year review",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://notnotp.com/notes/macbook-air-m4-for-dev/",
+    "published_at": "2026-07-01 10:20:29+00:00",
+    "collected_at": "2026-07-01 12:27:02.457783+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [
+      "Apple"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "MacBook Air M4",
+      "development"
+    ],
+    "tags": [
+      "MacBook Air",
+      "M4",
+      "development",
+      "review"
+    ]
+  },
+  {
+    "id": "news_0012",
+    "title": "AI models' values are different from most people's",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.economist.com/briefing/2026/06/25/ai-models-values-are-very-different-from-most-peoples",
+    "published_at": "2026-07-01 10:04:47+00:00",
+    "collected_at": "2026-07-01 12:27:02.457788+00:00",
+    "category": "research",
+    "sentiment": "negative",
+    "sentiment_score": -0.3,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI models",
+      "values"
+    ],
+    "tags": [
+      "AI",
+      "values",
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "news_0013",
+    "title": "Ask HN: How do you provide your AI agents with access to credentials/secrets?",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://news.ycombinator.com/item?id=48744486",
+    "published_at": "2026-07-01 10:02:37+00:00",
+    "collected_at": "2026-07-01 12:27:02.457795+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 4.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "credentials",
+      "secrets"
+    ],
+    "tags": [
+      "AI agents",
+      "security",
+      "credentials",
+      "secrets"
+    ]
+  },
+  {
+    "id": "news_0014",
+    "title": "Make AI Boring Again",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://charity.wtf/2026/06/24/make-ai-boring-again-xpost/",
+    "published_at": "2026-07-01 10:01:47+00:00",
+    "collected_at": "2026-07-01 12:27:02.457800+00:00",
+    "category": "social",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI"
+    ],
+    "tags": [
+      "AI",
+      "boring",
+      "simplicity",
+      "social impact"
+    ]
+  },
+  {
+    "id": "news_0015",
+    "title": "Apple accelerates app development with new intelligence frameworks",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://www.apple.com/in/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/",
+    "published_at": "2026-07-01 09:56:18+00:00",
+    "collected_at": "2026-07-01 12:27:02.457806+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 7.0,
+    "companies": [
+      "Apple"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "intelligence frameworks",
+      "app development"
+    ],
+    "tags": [
+      "Apple",
+      "app development",
+      "AI frameworks",
+      "technology"
+    ]
+  },
+  {
+    "id": "news_0016",
+    "title": "AI Engineering Roadmap",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://aiengineeringfromscratch.com/prereqs.html",
+    "published_at": "2026-07-01 09:48:29+00:00",
+    "collected_at": "2026-07-01 12:27:02.457812+00:00",
+    "category": "other",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI Engineering"
+    ],
+    "tags": [
+      "AI",
+      "engineering",
+      "roadmap"
+    ]
+  },
+  {
+    "id": "news_0017",
+    "title": "AI Agent vs. Cron",
+    "summary": "Most use cases that ai agents are suggested for can be done with a cron that calls LLM for processing. I understand there are genuine use cases, but I dont get why all the fervor is about",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://news.ycombinator.com/item?id=48744381",
+    "published_at": "2026-07-01 09:45:55+00:00",
+    "collected_at": "2026-07-01 12:27:02.457822+00:00",
+    "category": "research",
+    "sentiment": "negative",
+    "sentiment_score": -0.3,
+    "impact_score": 4.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI Agent",
+      "Cron",
+      "LLM"
+    ],
+    "tags": [
+      "AI Agent",
+      "Cron",
+      "LLM",
+      "comparison"
+    ]
+  },
+  {
+    "id": "news_0018",
+    "title": "GLM-5.2's Code Reviews Are Only as Good as Your Prompt",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://blog.kilo.ai/p/glm-52s-code-reviews-are-only-as",
+    "published_at": "2026-07-01 09:41:50+00:00",
+    "collected_at": "2026-07-01 12:27:02.457828+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "GLM-5.2",
+      "code review",
+      "prompt"
+    ],
+    "tags": [
+      "GLM-5.2",
+      "code review",
+      "AI",
+      "prompt engineering"
+    ]
+  },
+  {
+    "id": "news_0019",
+    "title": "Show HN: Bol.ai – Extract structured data from Bills of Lading",
+    "summary": "",
+    "source": "Hacker News",
+    "source_type": "aggregator",
+    "url": "https://bol.ai/",
+    "published_at": "2026-07-01 09:39:18+00:00",
+    "collected_at": "2026-07-01 12:27:02.457835+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 6.0,
+    "companies": [
+      "Bol.ai"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "structured data extraction",
+      "Bills of Lading"
+    ],
+    "tags": [
+      "Bol.ai",
+      "data extraction",
+      "Bills of Lading",
+      "AI"
+    ]
+  },
+  {
+    "id": "news_0020",
+    "title": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://news.ycombinator.com/newsguidelines.html#generated",
+    "published_at": "2026-03-11 19:29:29+00:00",
+    "collected_at": "2026-07-01 12:27:02.457842+00:00",
+    "category": "policy",
+    "sentiment": "negative",
+    "sentiment_score": -0.3,
+    "impact_score": 4.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI-generated content"
+    ],
+    "tags": [
+      "AI moderation",
+      "community guidelines",
+      "human conversation"
+    ]
+  },
+  {
+    "id": "news_0021",
+    "title": "Airfoil",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://ciechanow.ski/airfoil/",
+    "published_at": "2024-02-27 16:32:49+00:00",
+    "collected_at": "2026-07-01 12:27:02.457846+00:00",
+    "category": "other",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 1.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [],
+    "tags": [
+      "airfoil",
+      "technology"
+    ]
+  },
+  {
+    "id": "news_0022",
+    "title": "Open source AI is the path forward",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+    "published_at": "2024-07-23 15:08:41+00:00",
+    "collected_at": "2026-07-01 12:27:02.457852+00:00",
+    "category": "policy",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "open source AI"
+    ],
+    "tags": [
+      "open source",
+      "AI development",
+      "path forward"
+    ]
+  },
+  {
+    "id": "news_0023",
+    "title": "My AI skeptic friends are all nuts",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://fly.io/blog/youre-all-nuts/",
+    "published_at": "2025-06-02 21:09:53+00:00",
+    "collected_at": "2026-07-01 12:27:02.457857+00:00",
+    "category": "social",
+    "sentiment": "negative",
+    "sentiment_score": -0.5,
+    "impact_score": 3.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [],
+    "tags": [
+      "AI skepticism",
+      "opinion",
+      "debate"
+    ]
+  },
+  {
+    "id": "news_0024",
+    "title": "An AI agent published a hit piece on me",
+    "summary": "Previously: AI agent opens a PR write a blogpost to shames the maintainer who closes it - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46987559 - Feb 2026 (582 comments)",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/",
+    "published_at": "2026-02-12 16:23:24+00:00",
+    "collected_at": "2026-07-01 12:27:02.457867+00:00",
+    "category": "social",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agent"
+    ],
+    "tags": [
+      "AI agent",
+      "hit piece",
+      "open source",
+      "maintainer",
+      "controversy"
+    ]
+  },
+  {
+    "id": "news_0025",
+    "title": "LLM Inevitabilism",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://tomrenner.com/posts/llm-inevitabilism/",
+    "published_at": "2025-07-15 04:35:35+00:00",
+    "collected_at": "2026-07-01 12:27:02.457873+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM"
+    ],
+    "tags": [
+      "LLM",
+      "inevitability",
+      "AI趋势"
+    ]
+  },
+  {
+    "id": "news_0026",
+    "title": "Learning to Reason with LLMs",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://openai.com/index/learning-to-reason-with-llms/",
+    "published_at": "2024-09-12 17:08:46+00:00",
+    "collected_at": "2026-07-01 12:27:02.457879+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM",
+      "reasoning"
+    ],
+    "tags": [
+      "LLM",
+      "推理",
+      "AI研究"
+    ]
+  },
+  {
+    "id": "news_0027",
+    "title": "LLM Visualization",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://bbycroft.net/llm",
+    "published_at": "2023-12-03 06:08:29+00:00",
+    "collected_at": "2026-07-01 12:27:02.457883+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM",
+      "可视化"
+    ],
+    "tags": [
+      "LLM",
+      "可视化",
+      "AI工具"
+    ]
+  },
+  {
+    "id": "news_0028",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://arxiv.org/abs/2501.12948",
+    "published_at": "2025-01-25 18:39:49+00:00",
+    "collected_at": "2026-07-01 12:27:02.457889+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 8.0,
+    "companies": [
+      "DeepSeek"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM",
+      "强化学习",
+      "推理能力"
+    ],
+    "tags": [
+      "DeepSeek",
+      "RL",
+      "推理",
+      "LLM"
+    ]
+  },
+  {
+    "id": "news_0029",
+    "title": "A small number of samples can poison LLMs of any size",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://www.anthropic.com/research/small-samples-poison",
+    "published_at": "2025-10-09 16:04:04+00:00",
+    "collected_at": "2026-07-01 12:27:02.457895+00:00",
+    "category": "research",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM",
+      "数据投毒"
+    ],
+    "tags": [
+      "LLM",
+      "安全",
+      "数据投毒",
+      "AI风险"
+    ]
+  },
+  {
+    "id": "news_0030",
+    "title": "GPT-4",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://openai.com/research/gpt-4",
+    "published_at": "2023-03-14 16:55:34+00:00",
+    "collected_at": "2026-07-01 12:27:02.457900+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [
+      "OpenAI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "GPT-4"
+    ],
+    "tags": [
+      "GPT-4",
+      "大语言模型",
+      "AI技术"
+    ]
+  },
+  {
+    "id": "news_0031",
+    "title": "GPT-4o",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://openai.com/index/hello-gpt-4o/",
+    "published_at": "2024-05-13 17:28:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.457904+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [
+      "OpenAI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "GPT-4o"
+    ],
+    "tags": [
+      "GPT-4o",
+      "大语言模型",
+      "AI技术"
+    ]
+  },
+  {
+    "id": "news_0032",
+    "title": "GPT-5",
+    "summary": "https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=0Uu_VJeVVfo",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://openai.com/gpt-5/",
+    "published_at": "2025-08-07 17:00:21+00:00",
+    "collected_at": "2026-07-01 12:27:02.457909+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 8.0,
+    "companies": [
+      "OpenAI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "GPT-5"
+    ],
+    "tags": [
+      "GPT-5",
+      "大语言模型",
+      "AI技术"
+    ]
+  },
+  {
+    "id": "news_0033",
+    "title": "GPT-5.5",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://openai.com/index/introducing-gpt-5-5/",
+    "published_at": "2026-04-23 18:01:39+00:00",
+    "collected_at": "2026-07-01 12:27:02.457914+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [
+      "OpenAI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "GPT-5.5"
+    ],
+    "tags": [
+      "GPT-5.5",
+      "大语言模型",
+      "AI技术"
+    ]
+  },
+  {
+    "id": "news_0034",
+    "title": "A GPT in 60 Lines of NumPy",
+    "summary": "",
+    "source": "Hacker News Top",
+    "source_type": "aggregator",
+    "url": "https://jaykmody.com/blog/gpt-from-scratch/",
+    "published_at": "2023-02-09 16:08:18+00:00",
+    "collected_at": "2026-07-01 12:27:02.457919+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "GPT",
+      "NumPy"
+    ],
+    "tags": [
+      "GPT",
+      "NumPy",
+      "开源实现",
+      "技术教程"
+    ]
+  },
+  {
+    "id": "news_0035",
+    "title": "The ‘Father of the Internet’ is finally retiring",
+    "summary": "Vinton Cerf, one of the creators of the protocols underlying the internet, will step down as Google's chief internet evangelist next week.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/the-father-of-the-internet-is-finally-retiring/",
+    "published_at": "2026-07-01 03:15:37+00:00",
+    "collected_at": "2026-07-01 12:27:02.460419+00:00",
+    "category": "social",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [
+      "Google"
+    ],
+    "key_persons": [
+      "Vinton Cerf"
+    ],
+    "key_technologies": [
+      "internet protocols"
+    ],
+    "tags": [
+      "retirement",
+      "internet pioneer",
+      "Google"
+    ]
+  },
+  {
+    "id": "news_0036",
+    "title": "Trump drops restrictions on Anthropic’s Mythos and Fable models",
+    "summary": "The Trump administration's erratic approach to AI policymaking has left companies across the industry with little clarity about what will govern future model releases.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/trump-drops-restrictions-on-anthropics-mythos-and-fable-models/",
+    "published_at": "2026-07-01 02:16:06+00:00",
+    "collected_at": "2026-07-01 12:27:02.460830+00:00",
+    "category": "policy",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 8.0,
+    "companies": [
+      "Anthropic"
+    ],
+    "key_persons": [
+      "Donald Trump"
+    ],
+    "key_technologies": [
+      "AI models",
+      "Mythos",
+      "Fable"
+    ],
+    "tags": [
+      "AI regulation",
+      "policy uncertainty",
+      "Trump administration"
+    ]
+  },
+  {
+    "id": "news_0037",
+    "title": "Wayve launches $85M employee tender offer at $8.5B valuation",
+    "summary": "Wayve’s offering is part of a growing trend of AI startups using employee tenders as a strategic tool to attract and retain talent.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/wayve-launches-85m-employee-tender-offer-at-8-5b-valuation/",
+    "published_at": "2026-07-01 02:04:40+00:00",
+    "collected_at": "2026-07-01 12:27:02.461149+00:00",
+    "category": "business",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "Wayve"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI",
+      "autonomous driving"
+    ],
+    "tags": [
+      "tender offer",
+      "startup funding",
+      "talent retention"
+    ]
+  },
+  {
+    "id": "news_0038",
+    "title": "OpenClaw is finally available on Android and iOS",
+    "summary": "The free open source agentic program is finally invading your phone.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/openclaw-is-finally-available-on-android-and-ios/",
+    "published_at": "2026-06-30 21:53:28+00:00",
+    "collected_at": "2026-07-01 12:27:02.461660+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "OpenClaw",
+      "agentic program"
+    ],
+    "tags": [
+      "mobile launch",
+      "open source",
+      "AI agent"
+    ]
+  },
+  {
+    "id": "news_0039",
+    "title": "The DeepMind trio who built a poker AI are now making money for quant hedge funds",
+    "summary": "EquiLibre Technologies, a Prague-based AI lab founded by three ex-DeepMind researchers, is now valued at more than $500 million.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/the-deepmind-trio-who-built-a-poker-ai-are-now-making-money-for-quant-hedge-funds/",
+    "published_at": "2026-06-30 20:33:48+00:00",
+    "collected_at": "2026-07-01 12:27:02.462247+00:00",
+    "category": "business",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 7.0,
+    "companies": [
+      "EquiLibre Technologies",
+      "DeepMind"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "poker AI",
+      "quantitative finance",
+      "hedge fund"
+    ],
+    "tags": [
+      "AI startup",
+      "valuation",
+      "quant hedge fund"
+    ]
+  },
+  {
+    "id": "news_0040",
+    "title": "Google introduces a faster, cheaper image generator with Nano Banana 2 Lite",
+    "summary": "Google is updating its image generator to make it faster and cheaper, making it a more useful tool for creators looking to make AI content.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/google-introduces-a-faster-cheaper-image-generator-with-nano-banana-2-lite/",
+    "published_at": "2026-06-30 19:02:38+00:00",
+    "collected_at": "2026-07-01 12:27:02.462624+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "Google"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "image generator",
+      "Nano Banana 2 Lite",
+      "AI content"
+    ],
+    "tags": [
+      "Google",
+      "image generation",
+      "AI content",
+      "cost reduction",
+      "speed improvement"
+    ]
+  },
+  {
+    "id": "news_0041",
+    "title": "Nvidia competitor Etched hits $5B valuation, $1B in sales for AI chip",
+    "summary": "Nvidia AI chip competitor Etched says it has already booked $1 billion under contract for the inference systems powered by its chip.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+    "published_at": "2026-06-30 18:13:02+00:00",
+    "collected_at": "2026-07-01 12:27:02.463118+00:00",
+    "category": "business",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 8.0,
+    "companies": [
+      "Etched",
+      "Nvidia"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI chip",
+      "inference systems"
+    ],
+    "tags": [
+      "AI chip",
+      "valuation",
+      "Nvidia competitor",
+      "Etched",
+      "sales milestone"
+    ]
+  },
+  {
+    "id": "news_0042",
+    "title": "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+    "summary": "Anthropic’s Claude Sonnet 5 brings stronger agentic capabilities, lower pricing, and improved safety, positioning the model as a cheaper alternative to Opus, GPT-5.5, and Gemini Pro.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/",
+    "published_at": "2026-06-30 18:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.463392+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 7.0,
+    "companies": [
+      "Anthropic"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "Claude Sonnet 5",
+      "agentic capabilities",
+      "AI model"
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude Sonnet 5",
+      "AI agents",
+      "cost reduction",
+      "safety"
+    ]
+  },
+  {
+    "id": "news_0043",
+    "title": "Acti puts AI agents directly into your smartphone keyboard",
+    "summary": "Acti is betting the smartphone keyboard is the next home for AI assistants. The startup's new keyboard for iOS and Android works across apps and lets users create custom AI-powered shortcuts using natural language.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/acti-puts-ai-agents-directly-into-your-smartphone-keyboard/",
+    "published_at": "2026-06-30 17:52:46+00:00",
+    "collected_at": "2026-07-01 12:27:02.463828+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 5.0,
+    "companies": [
+      "Acti"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "smartphone keyboard",
+      "natural language shortcuts"
+    ],
+    "tags": [
+      "Acti",
+      "AI keyboard",
+      "smartphone",
+      "iOS",
+      "Android"
+    ]
+  },
+  {
+    "id": "news_0044",
+    "title": "Anthropic’s Claude Science bets on workflow, not a new model, to win over scientists",
+    "summary": "Anthropic's Claude Science is a workbench that gives scientists one environment to do computational research, saving them from the need to bounce between databases, pipelines, and tools.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/anthropics-claude-science-bets-on-workflow-not-a-new-model-to-win-over-scientists/",
+    "published_at": "2026-06-30 17:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.464273+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 6.0,
+    "companies": [
+      "Anthropic"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "Claude Science",
+      "workflow",
+      "computational research"
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude Science",
+      "scientific research",
+      "workflow",
+      "AI tools"
+    ]
+  },
+  {
+    "id": "news_0045",
+    "title": "X now offers an MCP server to make its platform easier for AI tools to use",
+    "summary": "X has launched a hosted MCP server, making it easier for developers to connect AI applications with the company’s API.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/x-now-offers-an-mcp-server-to-make-its-platform-easier-for-ai-tools-to-use/",
+    "published_at": "2026-06-30 15:08:42+00:00",
+    "collected_at": "2026-07-01 12:27:02.464538+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 7.0,
+    "companies": [
+      "X"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "MCP server",
+      "API"
+    ],
+    "tags": [
+      "MCP server",
+      "AI integration",
+      "developer tools",
+      "platform"
+    ]
+  },
+  {
+    "id": "news_0046",
+    "title": "Podcasting platform Riverside enters the newsletter publishing game",
+    "summary": "Users will be able use AI to create newsletters based on their recordings.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/podcasting-platform-riverside-enters-the-newsletter-publishing-game/",
+    "published_at": "2026-06-30 15:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.464793+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 5.0,
+    "companies": [
+      "Riverside"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI"
+    ],
+    "tags": [
+      "podcasting",
+      "newsletter",
+      "AI",
+      "content creation"
+    ]
+  },
+  {
+    "id": "news_0047",
+    "title": "Amazon launches new $1 billion FDE org, following OpenAI and Anthropic",
+    "summary": "Engineers on the new team will embed within companies to deploy purpose-built agents, focusing on fast deployments and customer self-sufficiency.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/amazon-launches-new-1-billion-fde-org-following-openai-and-anthropic/",
+    "published_at": "2026-06-30 15:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.465056+00:00",
+    "category": "business",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 9.0,
+    "companies": [
+      "Amazon",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents"
+    ],
+    "tags": [
+      "investment",
+      "AI agents",
+      "enterprise",
+      "deployment"
+    ]
+  },
+  {
+    "id": "news_0048",
+    "title": "Lumo, Proton’s privacy-focused AI chatbot, gets an upgrade",
+    "summary": "Proton's Lumo 2.0 is dropping this week, giving users a broader variety of capabilities.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/lumo-protons-privacy-focused-ai-chatbot-gets-an-upgrade/",
+    "published_at": "2026-06-30 14:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.465360+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "Proton"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI chatbot",
+      "Lumo 2.0"
+    ],
+    "tags": [
+      "AI chatbot",
+      "privacy",
+      "upgrade",
+      "Proton"
+    ]
+  },
+  {
+    "id": "news_0049",
+    "title": "Crypto exchange OKX wants AI agents to hire and pay each other",
+    "summary": "OKX is bringing together payments, identity, and reputation into a marketplace for AI agents.",
+    "source": "TechCrunch",
+    "source_type": "media",
+    "url": "https://techcrunch.com/2026/06/30/crypto-exchange-okx-wants-ai-agents-to-hire-and-pay-each-other/",
+    "published_at": "2026-06-30 09:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.465715+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.3,
+    "impact_score": 7.0,
+    "companies": [
+      "OKX"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "payments",
+      "identity",
+      "reputation"
+    ],
+    "tags": [
+      "crypto",
+      "AI agents",
+      "marketplace",
+      "payments"
+    ]
+  },
+  {
+    "id": "news_0050",
+    "title": "It's been 25 years since 'A.I. Artificial Intelligence', and we think this was peak Spielberg sci-fi - Space",
+    "summary": "It's been 25 years since 'A.I. Artificial Intelligence', and we think this was peak Spielberg sci-fi&nbsp;&nbsp;Space",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV1ZiY01LNzRFYXAwTVVPS2RldzY2QzhzeTV6dWNSOGh3TlNaRTBLUHlCZmtQMExQQlFTQjdxTG55WVNuZXBsQS1zc2tPOHVFV0ViS2ZkQjZOLU14dG9uTXNkYWNQcjRoTXBMUjZDWGlsN2Y1eWNqd2U3Slk4NHVRQWtLaWUteGxVV3hULXpBLXNRRkhvZ2d5VWVQMlUwajV6NXFZMHhtUnZrd2NOVDY3VFdkaGlidURhSlRaa3dLWFZVRVphTnZWU2pGRXJmOFlDZFV4Q2dIZ1RKUXZnaGx5TExhN3RndjZpREh4eVY3cTMyb203TG12Mnl5N3M?oc=5",
+    "published_at": "2026-06-29 21:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.466230+00:00",
+    "category": "social",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 3.0,
+    "companies": [],
+    "key_persons": [
+      "Steven Spielberg"
+    ],
+    "key_technologies": [
+      "Artificial Intelligence"
+    ],
+    "tags": [
+      "film",
+      "anniversary",
+      "sci-fi"
+    ]
+  },
+  {
+    "id": "news_0051",
+    "title": "AI warfare is already here - The Verge",
+    "summary": "AI warfare is already here&nbsp;&nbsp;The Verge",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHI1UU9zU3kyVkF0WTZXUEMwVS1aWDRPSEwxZmdIUzZwZ0NZdzY3aG5FMExSeTFwbUhDWGROSG42UzFNNldQdDlnd3pqdk1xZGhFY2dMNUgta2F2OVlUM3NlRVVPVmFoUElDdHJhVWRldzBrR183dTJNUm4waUxnMGk0MnViN1V2RmJVUDVhTmU2QQ?oc=5",
+    "published_at": "2026-05-26 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.466528+00:00",
+    "category": "social",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 8.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI warfare"
+    ],
+    "tags": [
+      "military",
+      "conflict",
+      "AI"
+    ]
+  },
+  {
+    "id": "news_0052",
+    "title": "AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns - The Guardian",
+    "summary": "AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns&nbsp;&nbsp;The Guardian",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTklxTWJwcms1UlBCeUYyTGtNTGFtdEtGcmR3bEJJWHY2VHRpbUJqR3lUdW13RkF6MWJ4SklkWEtEYUlOLURENnRDNWNjN1dCclZVVGNOQVV0OEg5U0gyY2pGWDVDY3JUR3lKelJGSHdxUUM1UXY2UXFpa09idjN1Z0ZLNFZWX2dmR1FyaDRrM2NVY2trNFJwbjJHdWZuYUUtck1rWU9VRWZEbV9kT2hXOUNxbm1iU3FwTlp3dzkzdUhQdw?oc=5",
+    "published_at": "2026-06-22 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.466808+00:00",
+    "category": "policy",
+    "sentiment": "negative",
+    "sentiment_score": -0.8,
+    "impact_score": 9.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI models"
+    ],
+    "tags": [
+      "security",
+      "threat",
+      "Five Eyes",
+      "government"
+    ]
+  },
+  {
+    "id": "news_0053",
+    "title": "The barista is human but an AI agent runs this experimental Swedish cafe - AP News",
+    "summary": "The barista is human but an AI agent runs this experimental Swedish cafe&nbsp;&nbsp;AP News",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZV9fVjkzR0c0eUxIOWE2VUFBWVVRaXNXdENZV3hjN1dfTWVTdlhCUlFlVTF0eTZ5SDV2LWJIbkQ5MkFrcG5UU3k2VkZrRTRFOGdRTERpZkhFM21OcnJ1bUtKemtWSWtxOEt6eFVEU3FQVWwyQUctZm1DQS1xaWpRNDJrenY5ZTZOV1B3VWpJX19KaENMTEdBbw?oc=5",
+    "published_at": "2026-05-12 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.467025+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agent"
+    ],
+    "tags": [
+      "cafe",
+      "experiment",
+      "automation"
+    ]
+  },
+  {
+    "id": "news_0054",
+    "title": "Pope Leo denounces ‘culture of power’ driving rise of AI - The Guardian",
+    "summary": "Pope Leo denounces ‘culture of power’ driving rise of AI&nbsp;&nbsp;The Guardian",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW5OY0J5WTgyZHNoNEFkcEoxa2VRa0p5bHdBcmxvMGRRSjBsQnd1blVqZ2FfbEFkRXZGYm1TZ0lIelFDdUhZRkN4eTUzaU15X1BZZEp6dEZjeGhBTmg5TTFCWmIybmhpMWdQaVFqVjA2WGd5VG5iRjlzaFVENzdNdUZuc1QzMXJmS0stTXZxeXJGVFUwSzF6N0NJQUtvWjBzSFE?oc=5",
+    "published_at": "2026-05-25 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.467303+00:00",
+    "category": "social",
+    "sentiment": "negative",
+    "sentiment_score": -0.4,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [
+      "Pope Leo"
+    ],
+    "key_technologies": [
+      "AI"
+    ],
+    "tags": [
+      "ethics",
+      "religion",
+      "criticism"
+    ]
+  },
+  {
+    "id": "news_0055",
+    "title": "AI-generated research papers are overwhelming peer review - The Verge",
+    "summary": "AI-generated research papers are overwhelming peer review&nbsp;&nbsp;The Verge",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWJaVlRXTkxZazVhek9RYjRTdVF6TWw3LUNkMXNZbFNjSElCbXFlOTV6cjFqengxZFh4M1RYa1hudTVkR2xDd2VSQlJTZDFwUVpTa2NFQWpoaGVUSkljM2tpVjFRSzYwc1B1bFhuQVp6NEhzeUEzbFplOHRod0FfeWdaMVdFNkpRVlBJX0RMeVVYV0JwZGlZeEJMS3F5N2dIQ3gzbQ?oc=5",
+    "published_at": "2026-05-15 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.467559+00:00",
+    "category": "research",
+    "sentiment": "negative",
+    "sentiment_score": -0.6,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI-generated content",
+      "peer review"
+    ],
+    "tags": [
+      "AI论文",
+      "学术评审",
+      "学术诚信"
+    ]
+  },
+  {
+    "id": "news_0056",
+    "title": "Tech is turning increasingly to religion in a quest to create ethical AI - AP News",
+    "summary": "Tech is turning increasingly to religion in a quest to create ethical AI&nbsp;&nbsp;AP News",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVUd5OUVsSFM1TVFLUFFtZjJOMUxna2ljRzNMdlRLNzY3M3NrNkIwdDROUE9UY1RoZnNWcUdjSGk4Q1A3bGNxc2wzQnZnbWxjSzV1X0JTX2JLRjZUcDZ0eGpycVF0M1NQWFBqSk1aY2JwMFVZRGNPeHFZVzFBU0c4LXl1RGZvcE5qaFlISENzRmZMaW91b2dBOThIc3VqdjZYbGdsVHEzVTN6N2dfQnZLUHBTVQ?oc=5",
+    "published_at": "2026-05-08 07:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.467810+00:00",
+    "category": "social",
+    "sentiment": "neutral",
+    "sentiment_score": 0.2,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "ethical AI"
+    ],
+    "tags": [
+      "AI伦理",
+      "宗教",
+      "科技伦理"
+    ]
+  },
+  {
+    "id": "news_0057",
+    "title": "Employers who laid off workers citing AI are already starting to regret it - CNBC",
+    "summary": "Employers who laid off workers citing AI are already starting to re",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVFRZTh6TC1hUFh6OVhVLVZJYk1YTDdYR05KNU5rd3lXZTRNRWxYQjlvSWJidHZMcWt2UUo4eEtpTTAwakphdVhaVG5OdkxVX0luOUhMM01sSDlaYUw4WDJMcFBaNDU4V3R2U3RQUUJiRnFoaHFySXdqSFpid2pJY2c1MlZIUHBFd1B5VWVDRW1LZU9LM21WMU9mQ21wRG9GRDh2MWhhc9IBrAFBVV95cUxQQmNqWjlZTVNjM25PRXVpX0NOTF9WNVFLY1NsOE9hbEZWVGdYdTI2Q2h2RFJMU1NOTGJJNFZHMVdYdWRwc0tuNkpRbXRMa2hnNDBPVFpHbDdmRjVDQjlaZWJqMUhmZjBJQUFMaVo3ajZ3YlprQmxLSzFocWYyaGFWM01FcHgySV9tcmZRRWhrQ204aDJFYXlqTklQYzQ1Y3lzbmc5NC1VV0V2Qlk1?oc=5",
+    "published_at": "2026-07-01 04:37:25+00:00",
+    "collected_at": "2026-07-01 12:27:02.468259+00:00",
+    "category": "business",
+    "sentiment": "negative",
+    "sentiment_score": -0.5,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI裁员"
+    ],
+    "tags": [
+      "裁员",
+      "AI替代",
+      "雇主后悔"
+    ]
+  },
+  {
+    "id": "news_0058",
+    "title": "NSF Prepares To Announce Artificial Intelligence Coordination Hubs - AFCEA International",
+    "summary": "NSF Prepares To Announce Artificial Intelligence Coordination Hubs&nbsp;&nbsp;AFCEA International",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFZTOE9fclJSWkJIVmR5cl95NVhBXy1iVjl1Qk80dDhya0tXTC12Slh2cXBnbjJOVGhNcHFEcEJRSWpqb2I2dEM4QTl1eGVOdnczRlFPLS1GZHhKQTJyZ1VmWnFsVkZTcllONk1XUWZ4ZWZkVGtzOXJ1Z3BOR0tSeERzeV9lUjcydHluYXViMHdhc3pnSVY2Yng4LUpMSHpLdFdIMExBOUI2amR0T0JvM2dB?oc=5",
+    "published_at": "2026-07-01 11:58:42+00:00",
+    "collected_at": "2026-07-01 12:27:02.468484+00:00",
+    "category": "policy",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 8.0,
+    "companies": [
+      "NSF"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI coordination hubs"
+    ],
+    "tags": [
+      "NSF",
+      "AI协调",
+      "政策支持"
+    ]
+  },
+  {
+    "id": "news_0059",
+    "title": "Bailey campaign embraces artificial intelligence in new era of politics - NPR Illinois",
+    "summary": "Bailey campaign embraces artificial intelligence in new era of politics&nbsp;&nbsp;NPR Illinois",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXVrSXhJN18yUzdVLS03NS15SDZsekQ2ZjRfMHBVdEtEczQzdlBFNHE5MHVmUTdoaWNSMVVvX3lmRlV3U1BISmhaUWVBakt1bG14eWNLdFkxSTdwYWxOc0tiSjRMVXBUQWFGOUhvNjBObVI2UXN1LWs5bDVoWlFweXZYa1hRQ1RpYkZKb21NZTRqVmlFY3F1aFZMQ0REa2N3SUp1ajVyd2sxRC1nUWpUb0ZKeWRjYXFMVHh2UlhoU1VsVkF6VW9la3RB?oc=5",
+    "published_at": "2026-06-30 18:38:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.468717+00:00",
+    "category": "social",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [
+      "Bailey"
+    ],
+    "key_technologies": [
+      "AI in politics"
+    ],
+    "tags": [
+      "政治",
+      "AI应用",
+      "竞选"
+    ]
+  },
+  {
+    "id": "news_0060",
+    "title": "Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging - Radiology Business",
+    "summary": "Nearly 100% of patients surveyed say they’d want to know when AI is used in imaging&nbsp;&nbsp;Radiology Business",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXlocXFqYjMycjc0Ny1YN2h4LW51M1dfZzVRZXZKSDBsM0VQeGZ4Wi1rYXVBbmhMckhXYnNiTzlvZ2VJcTNvRGRHa0VwYXBSYUhnVHFuWGFqaWxKVE5VMHJsOHctNThjSjhiRzJJRmx0MFhJUUIzU1Qxb0w5b0c5RS1RdEV2ZHpycnVIR0h6TmJibjY3cHhfbTI3XzhnY2lBZFctSlVxMnMzUmFyV3lXaS1EbThqMVJVT2JTT1NsTjRiMUNOZTk1VnhR?oc=5",
+    "published_at": "2026-07-01 06:10:50+00:00",
+    "collected_at": "2026-07-01 12:27:02.468975+00:00",
+    "category": "social",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI imaging"
+    ],
+    "tags": [
+      "patient survey",
+      "AI transparency",
+      "medical imaging"
+    ]
+  },
+  {
+    "id": "news_0061",
+    "title": "Artificial-intelligence competition in Europe: the role of DMA Article 6(7) - Bruegel",
+    "summary": "Artificial-intelligence competition in Europe: the role of DMA Article 6(7)&nbsp;&nbsp;Bruegel",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjQzR0lPdS16QzJpMW10NFFVNUFHM2VJUjdBZXhJNFpBWTFhbjRoUUlYaEEwa056Rk1Dbms2OGdxcWdaZlFIU3o4U3NuTXFYV18xR2dLRGhmcGV1U0d2Q1lKRkZLVXRCQ193a0RtQXpGOGQ5QnctUldTSW9rMmlaQWFpNDJpRGlCRzFGRHBpZXZsX0p1Z0FORTFrdm9FQ2lMWmc?oc=5",
+    "published_at": "2026-07-01 08:28:22+00:00",
+    "collected_at": "2026-07-01 12:27:02.469177+00:00",
+    "category": "policy",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI competition"
+    ],
+    "tags": [
+      "DMA",
+      "European regulation",
+      "AI policy"
+    ]
+  },
+  {
+    "id": "news_0062",
+    "title": "AI explained: Why the world needs to act now - UN News",
+    "summary": "AI explained: Why the world needs to act now&nbsp;&nbsp;UN News",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jaU5lV3pTT2hoUFhFa3loRVdPRXVaZEhlcW9IZ19PaF9BLXozMU1GVkI5dHRERWlMNVdsUkFISlZzNUlCcFBfTDFBM2JKRTVTckN4R3dRUQ?oc=5",
+    "published_at": "2026-07-01 09:00:00+00:00",
+    "collected_at": "2026-07-01 12:27:02.469427+00:00",
+    "category": "policy",
+    "sentiment": "neutral",
+    "sentiment_score": 0.2,
+    "impact_score": 8.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI"
+    ],
+    "tags": [
+      "UN",
+      "global action",
+      "AI governance"
+    ]
+  },
+  {
+    "id": "news_0063",
+    "title": "Pope Leo calls for humanity to guide artificial intelligence use - San Antonio Express-News",
+    "summary": "Pope Leo calls for humanity to guide artificial intelligence use&nbsp;&nbsp;San Antonio Express-News",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2d0UjRtSVBHNUZOazVCNHdjZm8zSGFNMWkyUFVuOXNsZi1TX0xHcW84MmlQQjI1dm1vUXdQZWZ2UDhZRmZfZjI2TzFlNEN5U1JqUmNabXJHbllSclN3OFdyX0ZlTnowQjY1bnhvSllqc3loYXlvOUtLMXBHcVVDbHVGRjVUejRpUGVxZ1lHNlhRWEF6cTB5TkVkRGtmZHdjd1NCcjZXNlFWRUstWlQxM2NFZ2RCS2s?oc=5",
+    "published_at": "2026-07-01 09:07:45+00:00",
+    "collected_at": "2026-07-01 12:27:02.469641+00:00",
+    "category": "social",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 5.0,
+    "companies": [],
+    "key_persons": [
+      "Pope Leo"
+    ],
+    "key_technologies": [
+      "artificial intelligence"
+    ],
+    "tags": [
+      "ethics",
+      "humanity",
+      "AI guidance"
+    ]
+  },
+  {
+    "id": "news_0064",
+    "title": "The Fourth Amendment Gap in the National AI Framework - The Regulatory Review",
+    "summary": "The Fourth Amendment Gap in the National AI Framework&nbsp;&nbsp;The Regulatory Review",
+    "source": "Google News",
+    "source_type": "aggregator",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1VZMl9Telk1cG15Um1wLWZfWm1lMExJSWpLMkdvY3d4OGxBUXBOMXhvckZUanJmWFZmcUxhOU02c0hlMXYzTnZqVzVYZlRDUVp1dEJXZC1maDNrMUJmTl9jcGQ3Mk9QZnc3SzRhUkZXYWo2eldtUlBGM1l5RTVYQk9iMy1Ud1hXNVFrZmV2NUlhdmhpanU1dHI2cmZjYjllNExV?oc=5",
+    "published_at": "2026-07-01 04:13:05+00:00",
+    "collected_at": "2026-07-01 12:27:02.469830+00:00",
+    "category": "policy",
+    "sentiment": "negative",
+    "sentiment_score": -0.3,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "AI framework"
+    ],
+    "tags": [
+      "Fourth Amendment",
+      "privacy",
+      "regulation"
+    ]
+  },
+  {
+    "id": "news_0065",
+    "title": "Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision",
+    "summary": "When does training language models (LMs) to generate explanations of their predictions yield faithful introspection, rather than superficial imitation? We study LMs trained to explain which features of their inputs influenced their behavior, using models' counterfactual behavior on modified inputs as supervision. Surprisingly, we find that LMs trained on fixed counterfactual explanations derived from earlier checkpoints of themselves, or even from behaviorally similar models in different families, frequently produce explanations more faithful to their own current behaviors than to those of their training targets. This \"introspective\" coupling between LM explanations and behaviors occurs when training explanations remain sufficiently correlated with current behaviors over the course of trai",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32038v1",
+    "published_at": "2026-06-30 17:59:32+00:00",
+    "collected_at": "2026-07-01 12:27:02.469869+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "language models",
+      "self-explanation training",
+      "introspective coupling",
+      "faithful introspection"
+    ],
+    "tags": [
+      "language models",
+      "explanation faithfulness",
+      "introspection",
+      "counterfactual supervision"
+    ]
+  },
+  {
+    "id": "news_0066",
+    "title": "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
+    "summary": "LLM agents increasingly act over long horizons, where a single trajectory can contain hundreds or thousands of actions. In these settings, outcome-only rewards provide too sparse guidance, failing to inform the model about the goodness of intermediate actions. Dense supervision methods aim to solve this problem by scoring intermediate steps, from intrinsic confidence to self-distillation and embedding similarities. However, it is common practice to evaluate them by measuring the downstream performance of a training pipeline that integrates them. This is expensive, conflates supervision quality with training engineering confounders, and renders different methodological families requiring distinct training setups incomparable. As a result, dense supervision methods are rarely benchmarked on",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32034v1",
+    "published_at": "2026-06-30 17:58:23+00:00",
+    "collected_at": "2026-07-01 12:27:02.469895+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLM agents",
+      "dense supervision",
+      "long-horizon tasks",
+      "self-distillation"
+    ],
+    "tags": [
+      "LLM agents",
+      "dense supervision",
+      "long-horizon",
+      "evaluation"
+    ]
+  },
+  {
+    "id": "news_0067",
+    "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
+    "summary": "Metacognition is a critical component of intelligence that describes the ability to monitor and regulate one's own cognitive processes. Yet LLMs exhibit systemic deficiencies in key metacognitive faculties: they hallucinate with high confidence, fail to recognize knowledge boundaries, and misrepresent their internal uncertainty--undermining trustworthiness and reliability. Since monitoring task performance and adapting behavior accordingly are central to metacognition, we posit that models capable of accurately judging their own performance are better positioned to improve it. We operationalize this idea via two novel mechanisms: reinforcement learning with metacognitive feedback (RLMF), a paradigm to refine completion rankings during preference optimization based on the quality of a model",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32032v1",
+    "published_at": "2026-06-30 17:56:01+00:00",
+    "collected_at": "2026-07-01 12:27:02.469920+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 8.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "reinforcement learning",
+      "metacognition",
+      "uncertainty expression",
+      "LLMs"
+    ],
+    "tags": [
+      "metacognition",
+      "uncertainty",
+      "LLMs",
+      "faithfulness",
+      "reinforcement learning"
+    ]
+  },
+  {
+    "id": "news_0068",
+    "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
+    "summary": "While large language models (LLMs) perform well on table tasks, they still make data referencing errors (DREs), i.e., incorrectly citing or omitting table values, despite understanding the table structure. Beyond final-answer accuracy, DREs directly compromise the correctness and reliability of intermediate reasoning steps. Yet prior studies have only offered limited, small-scale analyses. In this work, we present the first systematic evaluation of tabular data referencing errors across different models and tasks. Our results show that DREs occur across all tested models (1.7B to 20B parameters). Furthermore, we demonstrate that incorporating data referencing as a critic significantly improves answer accuracy up to 12.0%, through critic-based filtering and rejection sampling. Finally, we t",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32029v1",
+    "published_at": "2026-06-30 17:54:50+00:00",
+    "collected_at": "2026-07-01 12:27:02.469943+00:00",
+    "category": "research",
+    "sentiment": "negative",
+    "sentiment_score": -0.3,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "LLMs",
+      "table understanding",
+      "data referencing errors",
+      "error analysis"
+    ],
+    "tags": [
+      "LLMs",
+      "table tasks",
+      "data referencing errors",
+      "reliability"
+    ]
+  },
+  {
+    "id": "news_0069",
+    "title": "Freeform Preference Learning for Robotic Manipulation",
+    "summary": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for learning robot policies from freeform human preferences. Rather than asking annotators which of two trajectories is better overall, FPL lets them define natural-language preference axes, such as speed, safety, quality of placement, or carefulness, and provide pairwise preferences along each axis. These annotations are used to learn a language-conditioned reward model that maps a trajectory and preference label to an axis-specific reward. We use this model t",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32027v1",
+    "published_at": "2026-06-30 17:54:02+00:00",
+    "collected_at": "2026-07-01 12:27:02.469966+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "robotic manipulation",
+      "preference learning",
+      "freeform preferences",
+      "natural language"
+    ],
+    "tags": [
+      "robotics",
+      "preference learning",
+      "manipulation",
+      "reward design"
+    ]
+  },
+  {
+    "id": "news_0070",
+    "title": "AdaJEPA: An Adaptive Latent World Model",
+    "summary": "Latent world models enable planning from high-dimensional observations by predicting future states in a compact latent space. However, these models are typically kept frozen at test time: when their predictions become inaccurate, planning can fail, especially under test-time distribution shift. To address this, we propose AdaJEPA, an adaptive latent world model that performs test-time adaptation within the closed loop of model predictive control (MPC). After training, AdaJEPA plans and executes the first action chunk, uses the observed next-state transition as a self-supervised adaptation signal, and replans with the updated model. This closed-loop update continuously recalibrates the world model without additional expert demonstrations. Across a range of goal-reaching tasks, AdaJEPA subst",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32026v1",
+    "published_at": "2026-06-30 17:53:48+00:00",
+    "collected_at": "2026-07-01 12:27:02.469988+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "latent world model",
+      "model predictive control",
+      "test-time adaptation",
+      "self-supervised learning"
+    ],
+    "tags": [
+      "world model",
+      "reinforcement learning",
+      "adaptation",
+      "planning"
+    ]
+  },
+  {
+    "id": "news_0071",
+    "title": "FLORA: A deep learning approach to predict forest attributes from heterogeneous LiDAR data",
+    "summary": "Forest attributes are essential for national-scale resource monitoring. Airborne LiDAR metrics are among the auxiliary variables most strongly correlated with forest attributes used in National Forest Inventory (NFI) estimates. However, producing wall-to-wall predictions remains challenging when LiDAR data are acquired under heterogeneous conditions. As national LiDAR programs expand across Europe, variability in sensors, flight parameters, seasons, and scan angles limits the robustness of existing models, which are often calibrated for local conditions. We present FLORA (Forest LiDAR Octree Regression with Auxiliary Data), a deep learning framework that predicts six forest attributes: dominant height, total volume, deciduous volume, coniferous volume, basal area, and stem density from het",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32023v1",
+    "published_at": "2026-06-30 17:52:28+00:00",
+    "collected_at": "2026-07-01 12:27:02.470011+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "deep learning",
+      "LiDAR",
+      "forest attribute prediction",
+      "octree"
+    ],
+    "tags": [
+      "forestry",
+      "remote sensing",
+      "LiDAR",
+      "deep learning"
+    ]
+  },
+  {
+    "id": "news_0072",
+    "title": "TRIAGE: Role-Typed Credit Assignment for Agentic Reinforcement Learning",
+    "summary": "Agentic reinforcement learning requires assigning credit to environment-facing actions such as searches, clicks, edits, navigation commands, and object interactions. Standard GRPO uses the final verifier outcome as a uniform advantage over all action tokens. This outcome signal is useful but structurally incomplete: it punishes useful exploration in failed rollouts and reinforces redundant or regressive actions in successful rollouts. We propose TRIAGE, a role-typed credit assignment framework that adds a semantic role axis to outcome credit. A structured judge classifies each segment as decisive progress, useful exploration, no-progress infrastructure, or regression, and a fixed role-conditioned rule maps these labels to bounded segment-level process rewards. This keeps verifier outcomes",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32017v1",
+    "published_at": "2026-06-30 17:48:07+00:00",
+    "collected_at": "2026-07-01 12:27:02.470036+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "reinforcement learning",
+      "credit assignment",
+      "agentic AI",
+      "role-typed framework"
+    ],
+    "tags": [
+      "reinforcement learning",
+      "credit assignment",
+      "agentic",
+      "GRPO"
+    ]
+  },
+  {
+    "id": "news_0073",
+    "title": "AxDafny: Agentic Verified Code Generation in Dafny",
+    "summary": "We study agentic code generation in Dafny, where a model must generate both executable code and the proof artifacts for verification. We present AxDafny, a verifier-guided repair framework that iteratively generates implementations, invariants, assertions, and termination arguments. We also introduce LiveCodeBench-Pro-Dafny (LCB-Pro-Dafny), a benchmark of 250 competition-style programming problems translated into Dafny with formal specifications and a verifier-based evaluation harness. On LCB-Pro-Dafny, AxDafny substantially improves verification success over baseline GPT-5.5 performance. On DafnyBench, AxDafny achieves 92.7\\% verification success, outperforming the strongest previously reported proof-hint baseline by 6.5 percentage points. Lastly, we show that verification success and run",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32007v1",
+    "published_at": "2026-06-30 17:39:43+00:00",
+    "collected_at": "2026-07-01 12:27:02.470058+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 8.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "agentic code generation",
+      "Dafny",
+      "verification",
+      "proof artifacts"
+    ],
+    "tags": [
+      "code generation",
+      "verification",
+      "Dafny",
+      "agentic"
+    ]
+  },
+  {
+    "id": "news_0074",
+    "title": "PolicyGuard: From Organizational Policies to Neuro-SymbolicCompliance Review Engines",
+    "summary": "Policy-grounded document review requires determining whether a target document complies with organization-specific policies, guidelines, or playbooks. While large language models can assist with policy interpretation and document analysis, end-to-end prompting leaves the applied policy logic implicit, making compliance decisions difficult to inspect, update, and test. We present PolicyGuard, a neuro-symbolic framework for policy-grounded document compliance review. PolicyGuard converts organizational policy guidance into an executable review engine consisting of typed relational logic rules and atom-level extraction questions. During review, LLMs answer these local questions using retrieved document evidence, and a symbolic evaluator applies the formal rules to detect non-compliance. We in",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32004v1",
+    "published_at": "2026-06-30 17:37:57+00:00",
+    "collected_at": "2026-07-01 12:27:02.470081+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "neuro-symbolic",
+      "compliance review",
+      "policy engine",
+      "relational logic"
+    ],
+    "tags": [
+      "compliance",
+      "neuro-symbolic",
+      "policy",
+      "document review"
+    ]
+  },
+  {
+    "id": "news_0075",
+    "title": "SemRF: A Semantic Reference Frame for Residual-Stream Dynamics in Language Models",
+    "summary": "Residual-stream analysis asks how language-model computation evolves across depth, but intermediate decoding requires comparable readout coordinates across layers. If embedding anchors and unembedding readout disagree on the chosen span, apparent motion may reflect measurement drift rather than computation. We introduce \\emph{Semantic Reference Frames} (SemRF), an anchor-based formalism separating semantic measurement from residual dynamics. A SemRF fixes anchors and measures states against them. Pseudo-inverse tying gives exact synchronization; under restricted bi-invertibility, SemRF yields stable semantic-basis coordinates, distortion bounds, and near-identity changes. With the frame fixed, residual computation becomes a depthwise semantic trajectory. The anchors induce a semantic Voron",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32022v1",
+    "published_at": "2026-06-30 17:52:22+00:00",
+    "collected_at": "2026-07-01 12:27:02.470102+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "Semantic Reference Frames",
+      "residual-stream analysis",
+      "language models"
+    ],
+    "tags": [
+      "language models",
+      "interpretability",
+      "semantic measurement",
+      "residual dynamics"
+    ]
+  },
+  {
+    "id": "news_0076",
+    "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
+    "summary": "Classifiers based on Deep Neural Networks exhibit strong performance across domains, yet can fail catastrophically if they rely on spurious correlations, i.e., features that are predictive of the target label in the training data but are not causally linked and thus fail to generalize. For the vision domain, many such spurious correlations manifest themselves within the background of the image, where only the foreground is predictive of the class label. In this paper, we introduce Automated Background Swapping (AutoBackSwap) to reduce the reliance of classifiers on such spurious backgrounds. AutoBackSwap uses a secondary network to disentangle the foreground and background, followed by infilling to synthesize complete backgrounds, and finally combines different foregrounds and inpainted ba",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32018v1",
+    "published_at": "2026-06-30 17:50:24+00:00",
+    "collected_at": "2026-07-01 12:27:02.470127+00:00",
+    "category": "research",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "Automated Background Swapping",
+      "Deep Neural Networks",
+      "spurious correlations"
+    ],
+    "tags": [
+      "robustness",
+      "computer vision",
+      "spurious correlations",
+      "background swapping"
+    ]
+  },
+  {
+    "id": "news_0077",
+    "title": "FedLAB: Traceable Semantic Codebooks for Federated Multimodal Graph Foundation Learning",
+    "summary": "Multimodal graph foundation models aim to learn reusable knowledge from graphs enriched with text, images, attributes, and relational topology, thereby supporting diverse graph-centric and modality-centric tasks. In practice, however, such multimodal graphs are often distributed across decentralized clients, where raw contents and local structures cannot be centrally shared due to privacy constraints. This motivates federated multimodal graph foundation learning, which requires not only transferable representation learning but also intrinsic semantic traceability under strict data isolation. Existing methods usually exchange or store knowledge through parameters, prototypes, embeddings, or compact codebooks, which support optimization and transfer but do not explicitly expose how modality",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32016v1",
+    "published_at": "2026-06-30 17:47:39+00:00",
+    "collected_at": "2026-07-01 12:27:02.470157+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 6.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "federated learning",
+      "multimodal graph foundation models",
+      "semantic codebooks"
+    ],
+    "tags": [
+      "federated learning",
+      "multimodal",
+      "graph foundation models",
+      "privacy"
+    ]
+  },
+  {
+    "id": "news_0078",
+    "title": "CoMet: Context and Multiplicity Decomposition for Multimodal Uncertainty Estimation",
+    "summary": "Uncertainty estimation has been a long-standing challenge in AI models; it amounts to \"knowing what you don't know,\" and metacognition is notoriously difficult even for humans (cf. the Dunning-Kruger effect). Although it is still far from solved even in simpler classification systems, tackling it in multimodal large language models (MLLMs) is becoming increasingly important. Within MLLMs, uncertainty can stem from any of the diverse sources as well as from their relationships, and further can stem from the unbounded answers in the open-ended setting. To tackle the issues, we propose CoMet, an MLLM uncertainty estimation method by decomposing uncertainty into a context-specific term and a multiplicity-specific term. The former captures ambiguity induced by the given context (e.g., task or p",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32012v1",
+    "published_at": "2026-06-30 17:46:09+00:00",
+    "collected_at": "2026-07-01 12:27:02.470181+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "uncertainty estimation",
+      "multimodal large language models",
+      "CoMet"
+    ],
+    "tags": [
+      "uncertainty estimation",
+      "MLLMs",
+      "multimodal",
+      "metacognition"
+    ]
+  },
+  {
+    "id": "news_0079",
+    "title": "Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?",
+    "summary": "Mechanistic interpretability (MI) requires full access to model internals, yet the APIs for most widely deployed language models at best expose log-probabilities over output tokens. This creates a surrogate problem: when do measurements made on open models allow us to make claims about a closed model? We evaluate surrogate fidelity at the prediction, attribution, and representation levels. For binary classification tasks, log-odds provide an API-compatible scalar readout of the model's representation space, and leave-one-out attributions provide insight into model behavior. Across eleven models spanning four families (Llama, Qwen, GPT, and Gemini), we find that prediction fidelity substantially overstates attribution fidelity: models that agree on what the answer is often disagree on why.",
+    "source": "arXiv",
+    "source_type": "official",
+    "url": "http://arxiv.org/abs/2606.32008v1",
+    "published_at": "2026-06-30 17:43:44+00:00",
+    "collected_at": "2026-07-01 12:27:02.470204+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 7.0,
+    "companies": [],
+    "key_persons": [],
+    "key_technologies": [
+      "mechanistic interpretability",
+      "surrogate fidelity",
+      "open LLMs",
+      "closed LLMs"
+    ],
+    "tags": [
+      "interpretability",
+      "LLMs",
+      "surrogate models",
+      "API compatibility"
+    ]
+  },
+  {
+    "id": "news_0080",
+    "title": "[GitHub] Forsy-AI/agent-apprenticeship - The living ecosystem where AI agents run automated workflow loops on any task, improve through execution, and turn each run into reusable work experience + data to improve future agents.",
+    "summary": "The living ecosystem where AI agents run automated workflow loops on any task, improve through execution, and turn each run into reusable work experience + data to improve future agents.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/Forsy-AI/agent-apprenticeship",
+    "published_at": "2026-06-19 16:19:37+00:00",
+    "collected_at": "2026-07-01 12:27:02.470218+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 7.0,
+    "companies": [
+      "GitHub",
+      "Forsy-AI"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "automated workflow loops",
+      "reusable work experience"
+    ],
+    "tags": [
+      "AI agents",
+      "workflow automation",
+      "ecosystem",
+      "machine learning"
+    ]
+  },
+  {
+    "id": "news_0081",
+    "title": "[GitHub] sums001/Windows-Copilot-API - Reverse engineered Windows Copilot into an OpenAI-compatible API. Access GPT-4 and GPT-5 models through a simple REST interface without API keys or billing.",
+    "summary": "Reverse engineered Windows Copilot into an OpenAI-compatible API. Access GPT-4 and GPT-5 models through a simple REST interface without API keys or billing.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/sums001/Windows-Copilot-API",
+    "published_at": "2026-06-19 13:24:44+00:00",
+    "collected_at": "2026-07-01 12:27:02.470231+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 8.0,
+    "companies": [
+      "Microsoft",
+      "sums001"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "Windows Copilot",
+      "GPT-4",
+      "GPT-5",
+      "reverse engineering",
+      "OpenAI API"
+    ],
+    "tags": [
+      "reverse engineering",
+      "AI API",
+      "Copilot",
+      "GPT models"
+    ]
+  },
+  {
+    "id": "news_0082",
+    "title": "[GitHub] winsznx/theeleven - Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking.",
+    "summary": "Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/winsznx/theeleven",
+    "published_at": "2026-06-25 07:42:50+00:00",
+    "collected_at": "2026-07-01 12:27:02.470246+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.2,
+    "impact_score": 6.0,
+    "companies": [
+      "Uniswap",
+      "X Layer",
+      "winsznx"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "football prop markets",
+      "Uniswap v4",
+      "gasless staking",
+      "USDT0"
+    ],
+    "tags": [
+      "AI agents",
+      "DeFi",
+      "sports betting",
+      "blockchain"
+    ]
+  },
+  {
+    "id": "news_0083",
+    "title": "[GitHub] TianhangZhuzth/Fundamental-Ava - Build digital human beings — autonomous, collaborative, and socially intelligent agents. FNzgGxU31RWiDgLr3GvxxSa42nRntvZNSG6aBMQ1pump",
+    "summary": "Build digital human beings — autonomous, collaborative, and socially intelligent agents. FNzgGxU31RWiDgLr3GvxxSa42nRntvZNSG6aBMQ1pump",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/TianhangZhuzth/Fundamental-Ava",
+    "published_at": "2026-06-30 01:04:13+00:00",
+    "collected_at": "2026-07-01 12:27:02.470258+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 5.0,
+    "companies": [
+      "TianhangZhuzth"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "digital human beings",
+      "autonomous agents",
+      "socially intelligent agents"
+    ],
+    "tags": [
+      "digital humans",
+      "AI agents",
+      "social intelligence",
+      "autonomous systems"
+    ]
+  },
+  {
+    "id": "news_0084",
+    "title": "[GitHub] Plaer1/junction - VS Code chat sidebar for local AI coding agents",
+    "summary": "VS Code chat sidebar for local AI coding agents",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/Plaer1/junction",
+    "published_at": "2026-06-17 05:27:09+00:00",
+    "collected_at": "2026-07-01 12:27:02.470266+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "Microsoft",
+      "Plaer1"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "VS Code",
+      "chat sidebar",
+      "local AI coding agents"
+    ],
+    "tags": [
+      "VS Code",
+      "AI coding",
+      "developer tools",
+      "local agents"
+    ]
+  },
+  {
+    "id": "news_0085",
+    "title": "[GitHub] raiyanyahya/recall - Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline.",
+    "summary": "Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/raiyanyahya/recall",
+    "published_at": "2026-06-19 20:36:41+00:00",
+    "collected_at": "2026-07-01 12:27:02.470280+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "GitHub",
+      "Anthropic"
+    ],
+    "key_persons": [
+      "raiyanyahya"
+    ],
+    "key_technologies": [
+      "AI memory",
+      "offline memory",
+      "Claude Code"
+    ],
+    "tags": [
+      "AI memory",
+      "token efficiency",
+      "offline",
+      "Claude Code",
+      "developer tool"
+    ]
+  },
+  {
+    "id": "news_0086",
+    "title": "[GitHub] yo-WASSUP/Good-Badminton - 🏸 AI Badminton Hawk-Eye System",
+    "summary": "🏸 AI Badminton Hawk-Eye System",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/yo-WASSUP/Good-Badminton",
+    "published_at": "2026-06-20 10:16:22+00:00",
+    "collected_at": "2026-07-01 12:27:02.470289+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "impact_score": 5.0,
+    "companies": [
+      "GitHub"
+    ],
+    "key_persons": [
+      "yo-WASSUP"
+    ],
+    "key_technologies": [
+      "AI",
+      "badminton",
+      "Hawk-Eye system",
+      "computer vision"
+    ],
+    "tags": [
+      "AI sports",
+      "badminton",
+      "Hawk-Eye",
+      "computer vision",
+      "GitHub project"
+    ]
+  },
+  {
+    "id": "news_0087",
+    "title": "[GitHub] benchflow-ai/awesome-evals - A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
+    "summary": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/benchflow-ai/awesome-evals",
+    "published_at": "2026-06-24 08:10:33+00:00",
+    "collected_at": "2026-07-01 12:27:02.470304+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.3,
+    "impact_score": 5.0,
+    "companies": [
+      "BenchFlow",
+      "GitHub"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agents",
+      "evaluation",
+      "benchmarks"
+    ],
+    "tags": [
+      "AI agents",
+      "evaluation",
+      "resources",
+      "benchmarks",
+      "curated library"
+    ]
+  },
+  {
+    "id": "news_0088",
+    "title": "[GitHub] Kulaxyz/self-learning-skills - A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
+    "summary": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/Kulaxyz/self-learning-skills",
+    "published_at": "2026-06-28 19:30:36+00:00",
+    "collected_at": "2026-07-01 12:27:02.470318+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "impact_score": 6.0,
+    "companies": [
+      "GitHub",
+      "Anthropic",
+      "Cursor"
+    ],
+    "key_persons": [
+      "Kulaxyz"
+    ],
+    "key_technologies": [
+      "AI coding agents",
+      "self-learning",
+      "skill harvesting",
+      "Claude Code"
+    ],
+    "tags": [
+      "AI coding",
+      "self-improvement",
+      "skill reuse",
+      "Claude Code",
+      "developer tool"
+    ]
+  },
+  {
+    "id": "news_0089",
+    "title": "[GitHub] Pluviobyte/video-production-skills - Reusable AI video production skills library for creation, recreation, motion design, openers, and QA.",
+    "summary": "Reusable AI video production skills library for creation, recreation, motion design, openers, and QA.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/Pluviobyte/video-production-skills",
+    "published_at": "2026-06-26 05:50:51+00:00",
+    "collected_at": "2026-07-01 12:27:02.470329+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 4.0,
+    "companies": [
+      "GitHub"
+    ],
+    "key_persons": [
+      "Pluviobyte"
+    ],
+    "key_technologies": [
+      "AI video production",
+      "motion design",
+      "QA"
+    ],
+    "tags": [
+      "AI video",
+      "video production",
+      "motion design",
+      "reusable skills",
+      "GitHub project"
+    ]
+  },
+  {
+    "id": "news_0090",
+    "title": "[GitHub] PolyMaxi-Labs/polymarket-arbitrage-trading-bot - polymarket trading bot polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket bot polymarket bot polymarket trading bot",
+    "summary": "polymarket trading bot polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket bot polymarket bot polymarket trading bot",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/PolyMaxi-Labs/polymarket-arbitrage-trading-bot",
+    "published_at": "2026-06-17 10:16:06+00:00",
+    "collected_at": "2026-07-01 12:27:02.470348+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 3.0,
+    "companies": [
+      "PolyMaxi-Labs"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "trading bot",
+      "arbitrage",
+      "Polymarket"
+    ],
+    "tags": [
+      "trading bot",
+      "arbitrage",
+      "Polymarket",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "news_0091",
+    "title": "[GitHub] lycorp-jp/sim-use - Give your AI agent eyes and hands on iOS Simulator and Android emulator/devices.",
+    "summary": "Give your AI agent eyes and hands on iOS Simulator and Android emulator/devices.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/lycorp-jp/sim-use",
+    "published_at": "2026-06-26 05:59:56+00:00",
+    "collected_at": "2026-07-01 12:27:02.470359+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "impact_score": 6.0,
+    "companies": [
+      "lycorp-jp"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI agent",
+      "iOS Simulator",
+      "Android emulator"
+    ],
+    "tags": [
+      "AI agent",
+      "mobile testing",
+      "simulator",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "news_0092",
+    "title": "[GitHub] anasu1/text-humanizer - text-humanizer is an open-source project designed to convert text generated by AI to its \"humanized\" version. Bypasses the most of AI detectors such as Turnitin or GPTZero",
+    "summary": "text-humanizer is an open-source project designed to convert text generated by AI to its \"humanized\" version. Bypasses the most of AI detectors such as Turnitin or GPTZero",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/anasu1/text-humanizer",
+    "published_at": "2026-06-16 17:18:50+00:00",
+    "collected_at": "2026-07-01 12:27:02.470373+00:00",
+    "category": "technology",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 5.0,
+    "companies": [
+      "anasu1"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "text humanizer",
+      "AI detection bypass",
+      "Turnitin",
+      "GPTZero"
+    ],
+    "tags": [
+      "AI text",
+      "humanization",
+      "detection bypass",
+      "open-source",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "news_0093",
+    "title": "[GitHub] JCarterJohnson/vibecoded-design-tells - Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, with scripts, raw data, and charts.",
+    "summary": "Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, with scripts, raw data, and charts.",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/JCarterJohnson/vibecoded-design-tells",
+    "published_at": "2026-06-16 08:17:33+00:00",
+    "collected_at": "2026-07-01 12:27:02.470387+00:00",
+    "category": "research",
+    "sentiment": "neutral",
+    "sentiment_score": 0.0,
+    "impact_score": 4.0,
+    "companies": [
+      "JCarterJohnson"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "vibe-coded",
+      "AI-built sites",
+      "data mining"
+    ],
+    "tags": [
+      "vibe coding",
+      "AI design",
+      "Reddit data",
+      "visual tells",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "news_0094",
+    "title": "[GitHub] tutusagi/ai-fishing-game - 🎣 给 AI 玩的确定性文字钓鱼小游戏 · 单文件零依赖 · 让你的 AI 伴侣来钓鱼",
+    "summary": "🎣 给 AI 玩的确定性文字钓鱼小游戏 · 单文件零依赖 · 让你的 AI 伴侣来钓鱼",
+    "source": "GitHub Trending",
+    "source_type": "official",
+    "url": "https://github.com/tutusagi/ai-fishing-game",
+    "published_at": "2026-06-24 04:33:55+00:00",
+    "collected_at": "2026-07-01 12:27:02.470397+00:00",
+    "category": "technology",
+    "sentiment": "positive",
+    "sentiment_score": 0.5,
+    "impact_score": 2.0,
+    "companies": [
+      "tutusagi"
+    ],
+    "key_persons": [],
+    "key_technologies": [
+      "AI game",
+      "text-based game",
+      "fishing game"
+    ],
+    "tags": [
+      "AI game",
+      "fishing",
+      "text-based",
+      "single file",
+      "GitHub"
+    ]
+  }
+]
